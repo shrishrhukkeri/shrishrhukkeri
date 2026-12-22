@@ -2,38 +2,37 @@
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="60%" stop-color="#131820"/>
-      <stop offset="100%" stop-color="#11161D"/>
+      <stop offset="60%" stop-color="#11161D"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
     <linearGradient id="neonLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#C4A862" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#DBC481"/>
-      <stop offset="65%" stop-color="#D8CEB8"/>
-      <stop offset="100%" stop-color="#D8CEB8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#D6BE7B" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#D6BE7B"/>
+      <stop offset="65%" stop-color="#C4B589"/>
+      <stop offset="100%" stop-color="#C4B589" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="64" y1="115" x2="720" y2="115" gradientUnits="userSpaceOnUse">
+    <linearGradient id="titleGrad" x1="60" y1="115" x2="720" y2="115" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F0F6FC"/>
       <stop offset="70%" stop-color="#E6EDF3"/>
-      <stop offset="100%" stop-color="#E6DFCC"/>
+      <stop offset="100%" stop-color="#EAD79C"/>
     </linearGradient>
-    <linearGradient id="accentBar" x1="64" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#DBC481"/>
-      <stop offset="100%" stop-color="#D8CEB8"/>
+    <linearGradient id="accentBar" x1="60" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6BE7B"/>
+      <stop offset="100%" stop-color="#C4B589"/>
     </linearGradient>
     <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#DBC481" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#D8CEB8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#D6BE7B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C4B589" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="ambientGlow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(975 158) rotate(90) scale(185 215)">
-      <stop offset="0%" stop-color="#D8CEB8" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#DBC481" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#D6BE7B" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
     <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262D" stroke-width="1" opacity="0.55"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262D" stroke-width="1" opacity="0.5"/>
     </pattern>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="1.3" result="blur"/>
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="cardClip">
@@ -42,16 +41,14 @@
   </defs>
 
   <style>
-    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif; }
     .pulse { animation: pulseAnim 2.5s ease-in-out infinite; }
     .pulseSlow { animation: pulseAnim 4s ease-in-out infinite; }
     .traceFlow { stroke-dasharray: 180 960; animation: traceMove 5.8s linear infinite; }
-    .traceFlow2 { stroke-dasharray: 120 1020; animation: traceMove2 7.2s linear infinite; }
     .dashFlow { stroke-dasharray: 5 5; animation: dashSlide 1.8s linear infinite; }
-    @keyframes pulseAnim { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes pulseAnim { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
     @keyframes traceMove { 0% { stroke-dashoffset: 1140; } 100% { stroke-dashoffset: 0; } }
-    @keyframes traceMove2 { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1140; } }
     @keyframes dashSlide { 0% { stroke-dashoffset: 20; } 100% { stroke-dashoffset: 0; } }
   </style>
 
@@ -61,118 +58,91 @@
     <rect x="1" y="1" width="1198" height="338" fill="url(#ambientGlow1)"/>
     <rect x="1" y="1" width="1198" height="2" fill="url(#neonLine)" opacity="0.85"/>
 
-    <!-- Subtle Corner Brackets -->
-    <path d="M 22 40 L 22 22 L 40 22" stroke="#C4A862" stroke-width="1.4" opacity="0.55"/>
-    <path d="M 1160 22 L 1178 22 L 1178 40" stroke="#D8CEB8" stroke-width="1.4" opacity="0.55"/>
+    <!-- Top Status Pills (Larger, Clearer) -->
+    <g transform="translate(60, 50)">
+      <rect x="0" y="-16" width="198" height="28" rx="14" fill="#161B22" stroke="#30363D"/>
+      <circle cx="18" cy="-2" r="4" fill="#D6BE7B" class="pulse"/>
+      <text x="32" y="3" fill="#E6EDF3" font-size="12.5" font-weight="600" class="mono">BENGALURU, IN</text>
 
-    <!-- Top Status Pills -->
-    <g transform="translate(64, 48)">
-      <rect x="0" y="-14" width="268" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <circle cx="15" cy="-2" r="3.8" fill="#C4A862" filter="url(#glow)" class="pulse"/>
-      <text x="27" y="2" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9" class="mono">ONLINE // BENGALURU, IN</text>
+      <rect x="212" y="-16" width="214" height="28" rx="14" fill="#161B22" stroke="#30363D"/>
+      <text x="319" y="3" text-anchor="middle" fill="#EAD79C" font-size="12.5" font-weight="600" class="mono">RNSIT CSE · 9.07 CGPA</text>
 
-      <rect x="280" y="-14" width="184" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="372" y="2" text-anchor="middle" fill="#E6DFCC" font-size="11" font-weight="600" letter-spacing="0.7" class="mono">RNSIT CSE '27 · 9.07</text>
-
-      <rect x="476" y="-14" width="184" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="568" y="2" text-anchor="middle" fill="#C4A862" font-size="11" font-weight="600" letter-spacing="0.7" class="mono">2× IEEE · SIH WINNER</text>
+      <rect x="440" y="-16" width="214" height="28" rx="14" fill="#161B22" stroke="#30363D"/>
+      <text x="547" y="3" text-anchor="middle" fill="#D6BE7B" font-size="12.5" font-weight="600" class="mono">2× IEEE · SIH WINNER</text>
     </g>
 
     <!-- Primary Title & Tagline -->
-    <text x="64" y="128" fill="url(#titleGrad)" font-size="48" font-weight="800" letter-spacing="-0.8" class="sans">Shrish Rahul Hukkeri</text>
-    <rect x="64" y="144" width="220" height="3" rx="1.5" fill="url(#accentBar)" filter="url(#glow)"/>
+    <text x="60" y="132" fill="url(#titleGrad)" font-size="52" font-weight="800" letter-spacing="-0.8" class="sans">Shrish Rahul Hukkeri</text>
+    <rect x="60" y="150" width="220" height="3" rx="1.5" fill="url(#accentBar)"/>
 
-    <text x="64" y="182" fill="#E6EDF3" font-size="20" font-weight="600" letter-spacing="0.1" class="sans">
-      AI, Edge IoT &amp; UAV Systems Engineer  ·  Full-Stack Builder
+    <text x="60" y="190" fill="#EAD79C" font-size="22" font-weight="600" class="sans">
+      Innovating at the edge of possibility ✨
     </text>
 
-    <text x="64" y="213" fill="#8B949E" font-size="13.5" font-weight="400" letter-spacing="0.2" class="mono">
-      1st CSE Research Assistant @ RNSIT  |  UAV Head @ Zepco &amp; CDDT  |  Tech Head @ Antariksh
+    <text x="60" y="222" fill="#8B949E" font-size="16" font-weight="500" class="sans">
+      AI, Edge IoT &amp; UAV Systems  ·  CSE Research Assistant @ RNSIT
     </text>
 
-    <!-- Domain Pill Strip -->
-    <g transform="translate(64, 240)">
-      <rect x="0" y="0" width="142" height="26" rx="6" fill="#161B22" stroke="#C4A862" stroke-opacity="0.4"/>
-      <text x="71" y="17" text-anchor="middle" fill="#C4A862" font-size="11" font-weight="600" class="mono">AI / CV &amp; LLMs</text>
+    <!-- Domain Pill Strip (Larger Fonts) -->
+    <g transform="translate(60, 248)">
+      <rect x="0" y="0" width="124" height="30" rx="7" fill="#161B22" stroke="#D6BE7B" stroke-opacity="0.45"/>
+      <text x="62" y="20" text-anchor="middle" fill="#D6BE7B" font-size="13" font-weight="600" class="mono">AI &amp; CV</text>
 
-      <rect x="154" y="0" width="152" height="26" rx="6" fill="#161B22" stroke="#D8CEB8" stroke-opacity="0.4"/>
-      <text x="230" y="17" text-anchor="middle" fill="#E6DFCC" font-size="11" font-weight="600" class="mono">ESP32 · LoRa · IoT</text>
+      <rect x="136" y="0" width="142" height="30" rx="7" fill="#161B22" stroke="#30363D"/>
+      <text x="207" y="20" text-anchor="middle" fill="#EAD79C" font-size="13" font-weight="600" class="mono">IoT &amp; LoRa</text>
 
-      <rect x="318" y="0" width="148" height="26" rx="6" fill="#161B22" stroke="#B8A88A" stroke-opacity="0.4"/>
-      <text x="392" y="17" text-anchor="middle" fill="#D8CEB8" font-size="11" font-weight="600" class="mono">UAV · SLAM · ROS</text>
+      <rect x="290" y="0" width="142" height="30" rx="7" fill="#161B22" stroke="#30363D"/>
+      <text x="361" y="20" text-anchor="middle" fill="#E6EDF3" font-size="13" font-weight="600" class="mono">UAV &amp; SLAM</text>
 
-      <rect x="478" y="0" width="174" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
-      <text x="565" y="17" text-anchor="middle" fill="#C9D1D9" font-size="11" font-weight="600" class="mono">TypeScript · Python</text>
+      <rect x="444" y="0" width="142" height="30" rx="7" fill="#161B22" stroke="#30363D"/>
+      <text x="515" y="20" text-anchor="middle" fill="#E6EDF3" font-size="13" font-weight="600" class="mono">Full-Stack</text>
     </g>
 
-    <!-- Right-Side 4-Domain Multi-Node Orbital Ecosystem -->
-    <g transform="translate(975, 156)">
-      <circle cx="0" cy="0" r="116" stroke="#21262D" stroke-width="1.2" stroke-dasharray="4 6"/>
-      <circle cx="0" cy="0" r="88" stroke="#30363D" stroke-width="1.2"/>
+    <!-- Right-Side 4-Domain Orbital Ecosystem -->
+    <g transform="translate(975, 162)">
+      <circle cx="0" cy="0" r="118" stroke="#21262D" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <circle cx="0" cy="0" r="90" stroke="#30363D" stroke-width="1.2"/>
       <circle cx="0" cy="0" r="50" stroke="#21262D" stroke-width="1.2" stroke-dasharray="3 4"/>
 
-      <line x1="0" y1="0" x2="0" y2="-88" stroke="#C4A862" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
-      <line x1="0" y1="0" x2="88" y2="0" stroke="#D8CEB8" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
-      <line x1="0" y1="0" x2="0" y2="88" stroke="#E6DFCC" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
-      <line x1="0" y1="0" x2="-88" y2="0" stroke="#C4A862" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
+      <line x1="0" y1="0" x2="0" y2="-90" stroke="#D6BE7B" stroke-width="1.3" stroke-opacity="0.5" class="dashFlow"/>
+      <line x1="0" y1="0" x2="90" y2="0" stroke="#C4B589" stroke-width="1.3" stroke-opacity="0.5" class="dashFlow"/>
+      <line x1="0" y1="0" x2="0" y2="90" stroke="#EAD79C" stroke-width="1.3" stroke-opacity="0.5" class="dashFlow"/>
+      <line x1="0" y1="0" x2="-90" y2="0" stroke="#B8A472" stroke-width="1.3" stroke-opacity="0.5" class="dashFlow"/>
 
       <g>
-        <path d="M 0 0 L 0 -86 A 86 86 0 0 1 74 -43 Z" fill="url(#sweepGrad)"/>
-        <line x1="0" y1="0" x2="0" y2="-86" stroke="#DBC481" stroke-width="1.2" opacity="0.6"/>
+        <path d="M 0 0 L 0 -88 A 88 88 0 0 1 76 -44 Z" fill="url(#sweepGrad)"/>
+        <line x1="0" y1="0" x2="0" y2="-88" stroke="#D6BE7B" stroke-width="1.2" opacity="0.6"/>
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="9s" repeatCount="indefinite"/>
       </g>
 
-      <g>
-        <path d="M -110 0 A 110 110 0 0 1 -35 -104" stroke="#D8CEB8" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
-        <path d="M 110 0 A 110 110 0 0 1 35 104" stroke="#DBC481" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
-        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="15s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="24" fill="#161B22" stroke="#D6BE7B" stroke-width="1.6" filter="url(#glow)"/>
+      <text x="0" y="4.5" text-anchor="middle" fill="#EAD79C" font-size="11.5" font-weight="800" class="mono">CORE</text>
+
+      <g transform="translate(0, -90)">
+        <rect x="-34" y="-15" width="68" height="30" rx="8" fill="#161B22" stroke="#D6BE7B" stroke-width="1.3"/>
+        <text x="0" y="4.5" text-anchor="middle" fill="#E6EDF3" font-size="11.5" font-weight="700" class="mono">AI/ML</text>
+      </g>
+      <g transform="translate(90, 0)">
+        <rect x="-30" y="-15" width="60" height="30" rx="8" fill="#161B22" stroke="#C4B589" stroke-width="1.3"/>
+        <text x="0" y="4.5" text-anchor="middle" fill="#E6EDF3" font-size="11.5" font-weight="700" class="mono">IoT</text>
+      </g>
+      <g transform="translate(0, 90)">
+        <rect x="-30" y="-15" width="60" height="30" rx="8" fill="#161B22" stroke="#EAD79C" stroke-width="1.3"/>
+        <text x="0" y="4.5" text-anchor="middle" fill="#E6EDF3" font-size="11.5" font-weight="700" class="mono">UAV</text>
+      </g>
+      <g transform="translate(-90, 0)">
+        <rect x="-36" y="-15" width="72" height="30" rx="8" fill="#161B22" stroke="#B8A472" stroke-width="1.3"/>
+        <text x="0" y="4.5" text-anchor="middle" fill="#E6EDF3" font-size="11.5" font-weight="700" class="mono">STACK</text>
       </g>
 
-      <circle cx="0" cy="0" r="22" fill="#161B22" stroke="#DBC481" stroke-width="1.6" filter="url(#glow)"/>
-      <text x="0" y="4" text-anchor="middle" fill="#DBC481" font-size="10" font-weight="800" class="mono">CORE</text>
-
-      <g transform="translate(0, -88)">
-        <rect x="-28" y="-14" width="56" height="28" rx="8" fill="#161B22" stroke="#C4A862" stroke-width="1.3"/>
-        <circle cx="-13" cy="0" r="2.8" fill="#C4A862" class="pulse"/>
-        <text x="6" y="4" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">AI/ML</text>
-      </g>
-
-      <g transform="translate(88, 0)">
-        <rect x="-26" y="-14" width="52" height="28" rx="8" fill="#161B22" stroke="#D8CEB8" stroke-width="1.3"/>
-        <circle cx="-11" cy="0" r="2.8" fill="#D8CEB8" class="pulseSlow"/>
-        <text x="6" y="4" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">IoT</text>
-      </g>
-
-      <g transform="translate(0, 88)">
-        <rect x="-26" y="-14" width="52" height="28" rx="8" fill="#161B22" stroke="#E6DFCC" stroke-width="1.3"/>
-        <circle cx="-11" cy="0" r="2.8" fill="#E6DFCC" class="pulse"/>
-        <text x="6" y="4" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">UAV</text>
-      </g>
-
-      <g transform="translate(-88, 0)">
-        <rect x="-32" y="-14" width="64" height="28" rx="8" fill="#161B22" stroke="#C4A862" stroke-width="1.3"/>
-        <circle cx="-17" cy="0" r="2.8" fill="#C4A862" class="pulseSlow"/>
-        <text x="6" y="4" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">STACK</text>
-      </g>
-
-      <circle r="2.8" fill="#DBC481" filter="url(#glow)">
-        <animateMotion dur="2.2s" repeatCount="indefinite" path="M 0 -74 L 0 -22"/>
-      </circle>
-      <circle r="2.8" fill="#D8CEB8" filter="url(#glow)">
-        <animateMotion dur="2.6s" repeatCount="indefinite" path="M 22 0 L 62 0"/>
-      </circle>
-      <circle r="2.8" fill="#E6DFCC" filter="url(#glow)">
-        <animateMotion dur="2.4s" repeatCount="indefinite" path="M 0 74 L 0 22"/>
-      </circle>
-      <circle r="2.8" fill="#C4A862" filter="url(#glow)">
-        <animateMotion dur="2.8s" repeatCount="indefinite" path="M -22 0 L -56 0"/>
-      </circle>
+      <circle r="3" fill="#D6BE7B"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 0 -74 L 0 -24"/></circle>
+      <circle r="3" fill="#EAD79C"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 24 0 L 60 0"/></circle>
+      <circle r="3" fill="#D6BE7B"><animateMotion dur="2.4s" repeatCount="indefinite" path="M 0 74 L 0 24"/></circle>
+      <circle r="3" fill="#EAD79C"><animateMotion dur="2.8s" repeatCount="indefinite" path="M -24 0 L -54 0"/></circle>
     </g>
 
-    <!-- Bottom Animated Signal Waveform -->
-    <path d="M 1 312 Q 140 296, 260 312 T 520 312 T 780 308 T 1040 314 T 1199 308" stroke="#21262D" stroke-width="1.3" fill="none"/>
-    <path d="M 1 312 Q 140 296, 260 312 T 520 312 T 780 308 T 1040 314 T 1199 308" stroke="#DBC481" stroke-width="1.8" fill="none" filter="url(#glow)" class="traceFlow"/>
-    <path d="M 1 320 Q 180 330, 340 316 T 680 318 T 980 312 T 1199 320" stroke="#D8CEB8" stroke-width="1.4" fill="none" opacity="0.75" class="traceFlow2"/>
+    <path d="M 1 314 Q 140 298, 260 314 T 520 314 T 780 310 T 1040 316 T 1199 310" stroke="#21262D" stroke-width="1.3" fill="none"/>
+    <path d="M 1 314 Q 140 298, 260 314 T 520 314 T 780 310 T 1040 316 T 1199 310" stroke="#D6BE7B" stroke-width="1.8" fill="none" class="traceFlow"/>
   </g>
 
   <rect x="1" y="1" width="1198" height="338" rx="14" stroke="#30363D" stroke-width="1"/>

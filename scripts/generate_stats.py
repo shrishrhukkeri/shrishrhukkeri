@@ -283,38 +283,38 @@ def render_streak_svg(m: dict) -> str:
   <rect x="1" y="1" width="578" height="213" rx="12" fill="url(#cardBg)" stroke="#30363D" stroke-width="1"/>
   <rect x="1" y="1" width="578" height="1.5" rx="1" fill="url(#topAccent)"/>
 
-  <circle cx="22" cy="21" r="2.8" fill="{GOLD}"/>
-  <text x="32" y="25" fill="{TEXT_MUTED}" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">CONTRIBUTION TELEMETRY // @{escape(USERNAME)}</text>
+  <circle cx="22" cy="22" r="3" fill="{GOLD}"/>
+  <text x="34" y="26.5" fill="{TEXT_MUTED}" font-size="12" font-weight="600" letter-spacing="0.6" class="mono">CONTRIBUTIONS &amp; STREAK</text>
 
-  <line x1="193" y1="48" x2="193" y2="188" stroke="#21262D" stroke-width="1"/>
-  <line x1="387" y1="48" x2="387" y2="188" stroke="#21262D" stroke-width="1"/>
+  <line x1="193" y1="48" x2="193" y2="190" stroke="#21262D" stroke-width="1"/>
+  <line x1="387" y1="48" x2="387" y2="190" stroke="#21262D" stroke-width="1"/>
 
   <g transform="translate(97, 0)">
-    <text x="0" y="96" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="34" font-weight="800" class="sans">{total_str}</text>
-    <text x="0" y="126" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="12.5" font-weight="600" class="sans">Total Contributions</text>
-    <text x="0" y="148" text-anchor="middle" fill="{TEXT_MUTED}" font-size="10.5" class="mono">{created_label} - Present</text>
-    <rect x="-66" y="164" width="132" height="20" rx="10" fill="#161B22" stroke="#30363D"/>
-    <text x="0" y="177.5" text-anchor="middle" fill="{GOLD}" font-size="9.5" font-weight="600" class="mono">{escape(repo_line)}</text>
+    <text x="0" y="96" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="36" font-weight="800" class="sans">{total_str}</text>
+    <text x="0" y="128" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="14" font-weight="600" class="sans">Total Contributions</text>
+    <text x="0" y="152" text-anchor="middle" fill="{TEXT_MUTED}" font-size="11.5" class="mono">{created_label} - Now</text>
+    <rect x="-70" y="166" width="140" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="0" y="182" text-anchor="middle" fill="{GOLD}" font-size="11" font-weight="600" class="mono">{escape(repo_line)}</text>
   </g>
 
-  <g transform="translate(290, 96)">
+  <g transform="translate(290, 94)">
     <circle cx="0" cy="0" r="40" stroke="#21262D" stroke-width="4.5"/>
     <circle cx="0" cy="0" r="40" stroke="url(#ringGrad)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="232 252" transform="rotate(-74)"/>
     <g transform="translate(0, -40)" class="flame">
       <circle cx="0" cy="0" r="10" fill="#0D1117"/>
       <path d="M 0 -8 C 4 -3, 5.5 0.5, 4 4 C 3 6.5, 1.5 7.5, 0 7.5 C -2 7.5, -4 6, -4.5 3.5 C -5 1, -3 -2, -2 -3.5 C -1.5 -1.5, -0.5 -1, 0 -8 Z" fill="{GOLD_LIGHT}"/>
     </g>
-    <text x="0" y="10" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="28" font-weight="800" class="sans">{cur_str}</text>
+    <text x="0" y="10" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="30" font-weight="800" class="sans">{cur_str}</text>
   </g>
-  <text x="290" y="160" text-anchor="middle" fill="{GOLD}" font-size="13" font-weight="700" class="sans">Current Streak</text>
-  <text x="290" y="180" text-anchor="middle" fill="{TEXT_MUTED}" font-size="10.5" class="mono">{escape(cur_range)}</text>
+  <text x="290" y="160" text-anchor="middle" fill="{GOLD}" font-size="14" font-weight="700" class="sans">Current Streak</text>
+  <text x="290" y="182" text-anchor="middle" fill="{TEXT_MUTED}" font-size="11.5" class="mono">{escape(cur_range)}</text>
 
   <g transform="translate(483, 0)">
-    <text x="0" y="96" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="34" font-weight="800" class="sans">{long_str}</text>
-    <text x="0" y="126" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="12.5" font-weight="600" class="sans">Longest Streak</text>
-    <text x="0" y="148" text-anchor="middle" fill="{TEXT_MUTED}" font-size="10" class="mono">{escape(long_range)}</text>
-    <rect x="-56" y="164" width="112" height="20" rx="10" fill="#161B22" stroke="#30363D"/>
-    <text x="0" y="177.5" text-anchor="middle" fill="{TEXT_MUTED}" font-size="9.5" font-weight="600" class="mono">AUTO-SYNCED</text>
+    <text x="0" y="96" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="36" font-weight="800" class="sans">{long_str}</text>
+    <text x="0" y="128" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="14" font-weight="600" class="sans">Longest Streak</text>
+    <text x="0" y="152" text-anchor="middle" fill="{TEXT_MUTED}" font-size="11" class="mono">{escape(long_range)}</text>
+    <rect x="-56" y="166" width="112" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="0" y="182" text-anchor="middle" fill="{TEXT_MUTED}" font-size="11" font-weight="600" class="mono">AUTO-SYNCED</text>
   </g>
 </svg>
 '''
@@ -352,9 +352,9 @@ def render_languages_svg(m: dict) -> str:
         ly = 96 + row_idx * 30
         legend_items.append(
             f'<g transform="translate({lx}, {ly})">'
-            f'<circle cx="6" cy="-4" r="4.5" fill="{col}"/>'
-            f'<text x="18" y="0" fill="{TEXT_PRIMARY}" font-size="12.5" font-weight="600" class="sans">{escape(lang)}</text>'
-            f'<text x="242" y="0" text-anchor="end" fill="{TEXT_MUTED}" font-size="11.5" font-weight="600" class="mono">{pct:.1f}%</text>'
+            f'<circle cx="6" cy="-5" r="5" fill="{col}"/>'
+            f'<text x="20" y="0" fill="{TEXT_PRIMARY}" font-size="14" font-weight="600" class="sans">{escape(lang)}</text>'
+            f'<text x="242" y="0" text-anchor="end" fill="{TEXT_MUTED}" font-size="13" font-weight="600" class="mono">{pct:.1f}%</text>'
             f'</g>'
         )
 
@@ -394,14 +394,14 @@ def render_languages_svg(m: dict) -> str:
   <rect x="1" y="1" width="578" height="213" rx="12" fill="url(#langBg)" stroke="#30363D" stroke-width="1"/>
   <rect x="1" y="1" width="578" height="1.5" rx="1" fill="url(#topAccent2)"/>
 
-  <circle cx="26" cy="24" r="2.8" fill="{GOLD}" class="dotPulse"/>
-  <text x="36" y="28" fill="{TEXT_MUTED}" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">CODEBASE TELEMETRY // PUBLIC LANGUAGES</text>
-  <text x="554" y="28" text-anchor="end" fill="{GOLD}" font-size="10" font-weight="600" class="mono">{escape(vol_str)} INDEXED</text>
+  <circle cx="26" cy="24" r="3" fill="{GOLD}" class="dotPulse"/>
+  <text x="38" y="28.5" fill="{TEXT_MUTED}" font-size="12" font-weight="600" letter-spacing="0.6" class="mono">TOP LANGUAGES</text>
+  <text x="554" y="28.5" text-anchor="end" fill="{GOLD}" font-size="11.5" font-weight="600" class="mono">{escape(vol_str)} PUBLIC</text>
 
-  <rect x="26" y="58" width="528" height="10" rx="5" fill="#161B22"/>
+  <rect x="26" y="58" width="528" height="11" rx="5.5" fill="#161B22"/>
   <g clip-path="url(#barClip)">
     {''.join(segments)}
-    <rect x="-120" y="58" width="120" height="10" fill="url(#shimmerGrad)">
+    <rect x="-120" y="58" width="120" height="11" fill="url(#shimmerGrad)">
       <animate attributeName="x" values="-120;580" dur="4s" repeatCount="indefinite"/>
     </rect>
   </g>
@@ -409,8 +409,8 @@ def render_languages_svg(m: dict) -> str:
   {''.join(legend_items)}
 
   <line x1="26" y1="176" x2="554" y2="176" stroke="#21262D" stroke-width="1"/>
-  <text x="26" y="196" fill="{TEXT_DIM}" font-size="10" class="mono">SCOPE: PUBLIC NON-FORK REPOSITORIES</text>
-  <text x="554" y="196" text-anchor="end" fill="{TEXT_DIM}" font-size="10" class="mono">SYNCED: {escape(m['updated_utc'])}</text>
+  <text x="26" y="197" fill="{TEXT_DIM}" font-size="11" class="mono">PUBLIC REPOS ONLY</text>
+  <text x="554" y="197" text-anchor="end" fill="{TEXT_DIM}" font-size="11" class="mono">{escape(m['updated_utc'])}</text>
 </svg>
 '''
 
@@ -489,11 +489,11 @@ def render_activity_pulse_svg(m: dict) -> str:
 
   <rect x="1" y="1" width="1198" height="193" rx="12" fill="url(#pulseBg)" stroke="#30363D" stroke-width="1"/>
 
-  <circle cx="28" cy="28" r="3" fill="{GOLD}"/>
-  <text x="40" y="32" fill="{TEXT_PRIMARY}" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">52-WEEK CONTRIBUTION VELOCITY</text>
+  <circle cx="28" cy="28" r="3.5" fill="{GOLD}"/>
+  <text x="42" y="33" fill="{TEXT_PRIMARY}" font-size="13.5" font-weight="700" letter-spacing="0.6" class="mono">52-WEEK ACTIVITY</text>
 
-  <rect x="760" y="15" width="412" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
-  <text x="966" y="31" text-anchor="middle" fill="{TEXT_MUTED}" font-size="10.5" font-weight="600" class="mono">{escape(stats_pill)}</text>
+  <rect x="740" y="14" width="432" height="28" rx="14" fill="#161B22" stroke="#30363D"/>
+  <text x="956" y="32" text-anchor="middle" fill="{TEXT_MUTED}" font-size="12" font-weight="600" class="mono">{escape(stats_pill)}</text>
 
   <line x1="34" y1="92" x2="1166" y2="92" stroke="#21262D" stroke-dasharray="3 4"/>
   <line x1="34" y1="122" x2="1166" y2="122" stroke="#21262D" stroke-dasharray="3 4"/>
@@ -506,9 +506,9 @@ def render_activity_pulse_svg(m: dict) -> str:
   <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="{GOLD_LIGHT}" class="peakPing"/>
   <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="{GOLD_LIGHT}" stroke="#0D1117" stroke-width="1.5"/>
 
-  <text x="34" y="176" fill="{TEXT_DIM}" font-size="10" class="mono">52 WEEKS AGO</text>
-  <text x="600" y="176" text-anchor="middle" fill="{GOLD}" font-size="10" font-weight="600" class="mono">{escape(peak_label)}</text>
-  <text x="1166" y="176" text-anchor="end" fill="{TEXT_DIM}" font-size="10" class="mono">TODAY ({escape(m['today'].isoformat())})</text>
+  <text x="34" y="178" fill="{TEXT_DIM}" font-size="12" class="mono">52 WEEKS AGO</text>
+  <text x="600" y="178" text-anchor="middle" fill="{GOLD}" font-size="12" font-weight="600" class="mono">{escape(peak_label)}</text>
+  <text x="1166" y="178" text-anchor="end" fill="{TEXT_DIM}" font-size="12" class="mono">TODAY ({escape(m['today'].isoformat())})</text>
 </svg>
 '''
 
@@ -521,22 +521,22 @@ def render_recent_activity_svg(m: dict) -> str:
         row = idx // 2
         x = 24 + col * 584
         y = 54 + row * 68
-        msg = truncate(item["message"], 50)
+        msg = truncate(item["message"], 38)
         rows_svg.append(
             f'<g transform="translate({x}, {y})">'
-            f'<rect x="0" y="0" width="568" height="56" rx="10" fill="#161B22" stroke="#30363D"/>'
-            f'<circle cx="18" cy="20" r="3.5" fill="{GOLD}"/>'
-            f'<text x="30" y="24" fill="{TEXT_PRIMARY}" font-size="13" font-weight="700" class="sans">{escape(item["name"])}</text>'
-            f'<rect x="470" y="10" width="84" height="18" rx="9" fill="#0D1117" stroke="#30363D"/>'
-            f'<text x="512" y="22.5" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="9.5" font-weight="600" class="mono">{escape(item["lang"])}</text>'
-            f'<text x="18" y="43" fill="{TEXT_MUTED}" font-size="11" class="mono">{escape(msg)}</text>'
-            f'<text x="554" y="43" text-anchor="end" fill="{TEXT_DIM}" font-size="10" class="mono">{escape(item["date"])}</text>'
+            f'<rect x="0" y="0" width="568" height="60" rx="10" fill="#161B22" stroke="#30363D"/>'
+            f'<circle cx="18" cy="21" r="4" fill="{GOLD}"/>'
+            f'<text x="32" y="25" fill="{TEXT_PRIMARY}" font-size="15" font-weight="700" class="sans">{escape(item["name"])}</text>'
+            f'<rect x="462" y="10" width="92" height="22" rx="11" fill="#0D1117" stroke="#30363D"/>'
+            f'<text x="508" y="25" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="11.5" font-weight="600" class="mono">{escape(item["lang"])}</text>'
+            f'<text x="18" y="47" fill="{TEXT_MUTED}" font-size="12.5" class="mono">{escape(msg)}</text>'
+            f'<text x="554" y="47" text-anchor="end" fill="{TEXT_DIM}" font-size="11.5" class="mono">{escape(item["date"])}</text>'
             f'</g>'
         )
 
-    return f'''<svg width="1200" height="196" viewBox="0 0 1200 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Recent Public Repository Activity">
+    return f'''<svg width="1200" height="206" viewBox="0 0 1200 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Recent Public Repository Activity">
   <defs>
-    <linearGradient id="actBg" x1="0" y1="0" x2="1200" y2="196" gradientUnits="userSpaceOnUse">
+    <linearGradient id="actBg" x1="0" y1="0" x2="1200" y2="206" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
       <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
@@ -548,10 +548,10 @@ def render_recent_activity_svg(m: dict) -> str:
     @keyframes liveBlink {{ 0%, 100% {{ opacity: 0.4; }} 50% {{ opacity: 1; }} }}
   </style>
 
-  <rect x="1" y="1" width="1198" height="194" rx="12" fill="url(#actBg)" stroke="#30363D" stroke-width="1"/>
-  <circle cx="28" cy="28" r="3" fill="{GOLD}" class="liveDot"/>
-  <text x="40" y="32" fill="{TEXT_PRIMARY}" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">RECENT PUBLIC SHIP LOG // LIVE FEED</text>
-  <text x="1174" y="32" text-anchor="end" fill="{TEXT_DIM}" font-size="10" class="mono">LATEST COMMITS ACROSS PUBLIC REPOS</text>
+  <rect x="1" y="1" width="1198" height="204" rx="12" fill="url(#actBg)" stroke="#30363D" stroke-width="1"/>
+  <circle cx="28" cy="28" r="3.5" fill="{GOLD}" class="liveDot"/>
+  <text x="42" y="33" fill="{TEXT_PRIMARY}" font-size="13.5" font-weight="700" letter-spacing="0.6" class="mono">RECENT PUBLIC REPOS</text>
+  <text x="1174" y="33" text-anchor="end" fill="{TEXT_DIM}" font-size="11.5" class="mono">LATEST COMMITS</text>
 
   {''.join(rows_svg)}
 </svg>
