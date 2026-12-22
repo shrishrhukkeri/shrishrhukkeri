@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Animated Cyber-Physical Hero Banner -->
+<!-- Animated Multi-Domain Hero Banner -->
 <a href="https://shrish.work.gd">
-  <img src="./assets/hero-banner.svg" alt="Shrish Rahul Hukkeri — AI, Edge IoT & UAV Systems Engineer" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Shrish Rahul Hukkeri — AI, Edge IoT, UAV & Full-Stack Systems" width="100%" />
 </a>
 
 <br />
@@ -29,42 +29,74 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-## `01 // SYSTEM DOSSIER`
+## `01 // ENGINEERING DOMAINS`
 
-<table>
-<tr>
-<td width="52%" valign="top">
-
-### Engineering Focus
-- **AI & Edge Intelligence:** Vision models (`YOLO`, `OpenCV`, `MediaPipe`) & local LLM/RAG pipelines tuned for resource-constrained hardware.
-- **IoT & Embedded Systems:** End-to-end sensor-to-cloud telemetry on `ESP32`, `Arduino`, `Raspberry Pi`, `MQTT`, `LoRa`, and `BLE`.
-- **Drones & Robotics:** UAV flight control (`ArduPilot`, `MAVLink`), `LiDAR SLAM`, and autonomous perception as **Head of UAV/Drones** at Zepco & CDDT, RNSIT.
-- **Full-Stack Engineering:** Production web, mobile, and desktop systems built with `TypeScript`, `React`, `React Native`, `Python`, `Flask`, and `FastAPI`.
-
-</td>
-<td width="48%" valign="top">
-
-### Verified Highlights & Research
-- **Academic Standing:** B.E. CSE @ RNSIT (`9.07 / 10` CGPA) · **1st Research Assistant** selected from CSE Dept.
-- **IEEE Publications (2×):**
-  - *ICECST (Malaysia)* — On-Node RSSI Ranging for Large-Scale LoRaWAN Tracking
-  - *INCCSC (Kerala)* — Hybrid Unsupervised Network for Explainable Tabular Discovery
-- **National & Technical Honors:**
-  - **1st Place** · Smart India Hackathon (`₹25,000` Prize)
-  - **Top 15 / 450+** · Samsung Innovation Campus (IoT)
-  - **Top 14** · Boeing Zonal Aeromodelling · **1st** @ SVIT Drone Expo
-  - **1st Place** · PROP `'24` & `'25` · Kaggle Deep Learning Comp.
-  - **140+** Industry Certifications (IBM, Cisco, NPTEL, Coursera)
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="./assets/pillars-showcase.svg" alt="4-Pillar Engineering Animation Matrix: AI/CV, Edge IoT, UAV/SLAM, Full-Stack" width="100%" />
+</div>
 
 <br />
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-## `02 // TECH STACK`
+## `02 // IEEE RESEARCH & MILESTONES`
+
+<div align="center">
+  <img src="./assets/research-showcase.svg" alt="IEEE Conference Publications & National Honors" width="100%" />
+</div>
+
+<br />
+
+<img src="./assets/divider.svg" width="100%" alt="divider" />
+
+## `03 // FEATURED PUBLIC BUILDS`
+
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/shrishrhukkeri/my-website">
+    <img src="./assets/proj-portfolio.svg" alt="my-website Portfolio" width="100%" />
+  </a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/shrishrhukkeri/SolarQuant">
+    <img src="./assets/proj-solarquant.svg" alt="SolarQuant Forecasting Pipeline" width="100%" />
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/shrishrhukkeri/HumanTone">
+    <img src="./assets/proj-humantone.svg" alt="HumanTone NLP Engine" width="100%" />
+  </a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/shrishrhukkeri/Expo-Go">
+    <img src="./assets/proj-expogo.svg" alt="Expo-Go AR/VR App" width="100%" />
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/shrishrhukkeri/DAIL">
+    <img src="./assets/proj-dail.svg" alt="DAIL Full-Stack TypeScript App" width="100%" />
+  </a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/shrishrhukkeri/rnsit-progress-dash">
+    <img src="./assets/proj-progress-dash.svg" alt="rnsit-progress-dash" width="100%" />
+  </a>
+</td>
+</tr>
+</table>
+</div>
+
+<br />
+
+<img src="./assets/divider.svg" width="100%" alt="divider" />
+
+## `04 // TECH STACK`
 
 <div align="center">
 
@@ -127,70 +159,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-## `03 // FEATURED PUBLIC BUILDS`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [`my-website` · shrish.work.gd](https://github.com/shrishrhukkeri/my-website)
-`TypeScript` · `React` · `Tailwind` · `Framer Motion`
-
-Personal portfolio featuring custom motion design, a live telemetry simulator, research dossier, and a Groq-powered assistant.
-
-</td>
-<td width="50%" valign="top">
-
-### [`SolarQuant`](https://github.com/shrishrhukkeri/SolarQuant)
-`Python` · `Machine Learning` · `Data Pipeline`
-
-End-to-end solar forecasting pipeline with structured model training logs, artefacts, model card, and prediction outputs.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [`HumanTone`](https://github.com/shrishrhukkeri/HumanTone)
-`Python` · `NLP` · `Netlify Functions`
-
-Python-backed natural text refinement and tone engineering application deployed with serverless Netlify endpoints.
-
-</td>
-<td width="50%" valign="top">
-
-### [`Expo-Go`](https://github.com/shrishrhukkeri/Expo-Go)
-`React Native` · `JavaScript` · `AR/VR`
-
-Cross-platform AR/VR mobile application built on Expo with interactive spatial experiences.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [`DAIL`](https://github.com/shrishrhukkeri/DAIL)
-`TypeScript` · `Vite` · `Node.js`
-
-Full-stack TypeScript web platform combining a modular Vite frontend with a dedicated backend server layer.
-
-</td>
-<td width="50%" valign="top">
-
-### [`rnsit-progress-dash`](https://github.com/shrishrhukkeri/rnsit-progress-dash)
-`TypeScript` · `Vite` · `Express`
-
-Milestone and engineering progress dashboard designed for tracking RNSIT deep-tech project deliverables.
-
-</td>
-</tr>
-</table>
-
-<br />
-
-<img src="./assets/divider.svg" width="100%" alt="divider" />
-
-## `04 // GITHUB TELEMETRY & STREAK`
+## `05 // GITHUB TELEMETRY & STREAK`
 
 <div align="center">
 

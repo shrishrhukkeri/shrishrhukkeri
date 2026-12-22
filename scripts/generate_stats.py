@@ -316,22 +316,35 @@ def render_languages_svg(m: dict) -> str:
     <clipPath id="barClip">
       <rect x="26" y="58" width="528" height="10" rx="5"/>
     </clipPath>
+    <linearGradient id="shimmerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <style>
     .sans {{ font-family: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }}
     .mono {{ font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, monospace; }}
+    .dotPulse {{ animation: dotP 2.2s ease-in-out infinite; }}
+    @keyframes dotP {{
+      0%, 100% {{ opacity: 0.4; }}
+      50% {{ opacity: 1; }}
+    }}
   </style>
 
   <rect x="1.5" y="1.5" width="577" height="212" rx="14" fill="url(#langBg)" stroke="#1E293B" stroke-width="1.5"/>
   <rect x="2" y="2" width="576" height="2" rx="1" fill="url(#topAccent2)"/>
 
-  <circle cx="26" cy="24" r="3.2" fill="#00D9F5"/>
+  <circle cx="26" cy="24" r="3.2" fill="#00D9F5" class="dotPulse"/>
   <text x="36" y="28" fill="#94A3B8" font-size="10.5" font-weight="600" letter-spacing="1.1" class="mono">CODEBASE TELEMETRY // PUBLIC LANGUAGES</text>
   <text x="554" y="28" text-anchor="end" fill="#00F5A0" font-size="10" font-weight="600" class="mono">{escape(vol_str)} INDEXED</text>
 
   <rect x="26" y="58" width="528" height="10" rx="5" fill="#111C2E"/>
   <g clip-path="url(#barClip)">
     {''.join(segments)}
+    <rect x="-120" y="58" width="120" height="10" fill="url(#shimmerGrad)">
+      <animate attributeName="x" values="-120;580" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
   {''.join(legend_items)}
