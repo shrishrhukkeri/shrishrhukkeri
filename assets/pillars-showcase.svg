@@ -1,8 +1,8 @@
 <svg width="1200" height="255" viewBox="0 0 1200 255" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="4-Pillar Engineering Animation Matrix">
   <defs>
     <linearGradient id="pBg" x1="0" y1="0" x2="0" y2="255" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060A12"/>
-      <stop offset="100%" stop-color="#0B1322"/>
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131922"/>
     </linearGradient>
     <filter id="pGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
@@ -31,20 +31,20 @@
 
   <!-- PILLAR 1: AI / COMPUTER VISION / LLMs -->
   <g transform="translate(0, 0)">
-    <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#30363D" stroke-width="1.5"/>
     <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#00F5A0" opacity="0.8"/>
 
     <!-- Animated Vision Scanner + Neural Nodes -->
     <g transform="translate(18, 22)">
-      <rect x="0" y="0" width="248" height="114" rx="10" fill="#05080F" stroke="#132238"/>
+      <rect x="0" y="0" width="248" height="114" rx="10" fill="#0D1117" stroke="#21262D"/>
       <!-- Neural Network Layers -->
-      <line x1="42" y1="32" x2="108" y2="24" stroke="#1E3A5F" stroke-width="1.2"/>
-      <line x1="42" y1="32" x2="108" y2="57" stroke="#1E3A5F" stroke-width="1.2"/>
-      <line x1="42" y1="82" x2="108" y2="57" stroke="#1E3A5F" stroke-width="1.2"/>
-      <line x1="42" y1="82" x2="108" y2="90" stroke="#1E3A5F" stroke-width="1.2"/>
-      <line x1="108" y1="24" x2="176" y2="57" stroke="#1E3A5F" stroke-width="1.2"/>
+      <line x1="42" y1="32" x2="108" y2="24" stroke="#30363D" stroke-width="1.2"/>
+      <line x1="42" y1="32" x2="108" y2="57" stroke="#30363D" stroke-width="1.2"/>
+      <line x1="42" y1="82" x2="108" y2="57" stroke="#30363D" stroke-width="1.2"/>
+      <line x1="42" y1="82" x2="108" y2="90" stroke="#30363D" stroke-width="1.2"/>
+      <line x1="108" y1="24" x2="176" y2="57" stroke="#30363D" stroke-width="1.2"/>
       <line x1="108" y1="57" x2="176" y2="57" stroke="#00F5A0" stroke-opacity="0.4" stroke-width="1.5"/>
-      <line x1="108" y1="90" x2="176" y2="57" stroke="#1E3A5F" stroke-width="1.2"/>
+      <line x1="108" y1="90" x2="176" y2="57" stroke="#30363D" stroke-width="1.2"/>
 
       <circle cx="42" cy="32" r="6" fill="#0A192F" stroke="#00F5A0" stroke-width="1.6" class="pulse"/>
       <circle cx="42" cy="82" r="6" fill="#0A192F" stroke="#00D9F5" stroke-width="1.6" class="pulseDelay"/>
@@ -73,28 +73,28 @@
     </g>
 
     <text x="20" y="166" fill="#00F5A0" font-size="11" font-weight="700" letter-spacing="1" class="mono">01 // AI &amp; EDGE CV</text>
-    <text x="20" y="190" fill="#F8FAFC" font-size="16" font-weight="700" class="sans">Vision, ML &amp; Local LLMs</text>
-    <text x="20" y="212" fill="#94A3B8" font-size="11.5" class="sans">PyTorch · YOLO · OpenCV · RAG</text>
-    <text x="20" y="232" fill="#64748B" font-size="10.5" class="mono">&gt;90% real-time edge inference</text>
+    <text x="20" y="190" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">Vision, ML &amp; Local LLMs</text>
+    <text x="20" y="212" fill="#8B949E" font-size="11.5" class="sans">PyTorch · YOLO · OpenCV · RAG</text>
+    <text x="20" y="232" fill="#6E7681" font-size="10.5" class="mono">&gt;90% real-time edge inference</text>
   </g>
 
   <!-- PILLAR 2: EDGE IOT & EMBEDDED TELEMETRY -->
   <g transform="translate(304, 0)">
-    <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#30363D" stroke-width="1.5"/>
     <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#00D9F5" opacity="0.8"/>
 
     <g transform="translate(18, 22)">
-      <rect x="0" y="0" width="248" height="114" rx="10" fill="#05080F" stroke="#132238"/>
+      <rect x="0" y="0" width="248" height="114" rx="10" fill="#0D1117" stroke="#21262D"/>
       <!-- ESP32 / LoRa MCU Chip -->
       <rect x="24" y="36" width="44" height="44" rx="6" fill="#0A192F" stroke="#00D9F5" stroke-width="1.6"/>
       <text x="46" y="62" text-anchor="middle" fill="#00D9F5" font-size="10" font-weight="700" class="mono">ESP32</text>
       <!-- Pins -->
-      <line x1="16" y1="45" x2="24" y2="45" stroke="#64748B" stroke-width="2"/>
-      <line x1="16" y1="58" x2="24" y2="58" stroke="#64748B" stroke-width="2"/>
-      <line x1="16" y1="71" x2="24" y2="71" stroke="#64748B" stroke-width="2"/>
-      <line x1="68" y1="45" x2="76" y2="45" stroke="#64748B" stroke-width="2"/>
-      <line x1="68" y1="58" x2="76" y2="58" stroke="#64748B" stroke-width="2"/>
-      <line x1="68" y1="71" x2="76" y2="71" stroke="#64748B" stroke-width="2"/>
+      <line x1="16" y1="45" x2="24" y2="45" stroke="#6E7681" stroke-width="2"/>
+      <line x1="16" y1="58" x2="24" y2="58" stroke="#6E7681" stroke-width="2"/>
+      <line x1="16" y1="71" x2="24" y2="71" stroke="#6E7681" stroke-width="2"/>
+      <line x1="68" y1="45" x2="76" y2="45" stroke="#6E7681" stroke-width="2"/>
+      <line x1="68" y1="58" x2="76" y2="58" stroke="#6E7681" stroke-width="2"/>
+      <line x1="68" y1="71" x2="76" y2="71" stroke="#6E7681" stroke-width="2"/>
 
       <!-- LoRa Radiating Signal Arcs -->
       <path d="M 86 44 A 18 18 0 0 1 86 72" stroke="#00F5A0" stroke-width="1.8" fill="none">
@@ -110,24 +110,24 @@
       <!-- Live Telemetry Heartbeat / DDoS Spike Monitor -->
       <path d="M 122 72 L 140 72 L 148 44 L 156 84 L 164 52 L 172 72 L 194 72 L 202 26 L 210 90 L 218 58 L 236 58"
             stroke="#00F5A0" stroke-width="2" fill="none" filter="url(#pGlow)" class="ecg"/>
-      <text x="180" y="20" text-anchor="middle" fill="#64748B" font-size="9" class="mono">MQTT // RSSI TELEMETRY</text>
+      <text x="180" y="20" text-anchor="middle" fill="#6E7681" font-size="9" class="mono">MQTT // RSSI TELEMETRY</text>
     </g>
 
     <text x="20" y="166" fill="#00D9F5" font-size="11" font-weight="700" letter-spacing="1" class="mono">02 // IOT &amp; EMBEDDED</text>
-    <text x="20" y="190" fill="#F8FAFC" font-size="16" font-weight="700" class="sans">Sensors, LoRa &amp; Edge Sec</text>
-    <text x="20" y="212" fill="#94A3B8" font-size="11.5" class="sans">ESP32 · Arduino · MQTT · C++</text>
-    <text x="20" y="232" fill="#64748B" font-size="10.5" class="mono">Top 15/450+ Samsung IoT</text>
+    <text x="20" y="190" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">Sensors, LoRa &amp; Edge Sec</text>
+    <text x="20" y="212" fill="#8B949E" font-size="11.5" class="sans">ESP32 · Arduino · MQTT · C++</text>
+    <text x="20" y="232" fill="#6E7681" font-size="10.5" class="mono">Top 15/450+ Samsung IoT</text>
   </g>
 
   <!-- PILLAR 3: UAV, DRONES & ROBOTICS -->
   <g transform="translate(608, 0)">
-    <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#30363D" stroke-width="1.5"/>
     <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#38BDF8" opacity="0.8"/>
 
     <g transform="translate(18, 22)">
-      <rect x="0" y="0" width="248" height="114" rx="10" fill="#05080F" stroke="#132238"/>
+      <rect x="0" y="0" width="248" height="114" rx="10" fill="#0D1117" stroke="#21262D"/>
       <!-- LiDAR Ground Terrain -->
-      <path d="M 10 98 Q 60 80, 124 92 T 238 86" stroke="#1E3A5F" stroke-width="1.5" fill="none"/>
+      <path d="M 10 98 Q 60 80, 124 92 T 238 86" stroke="#30363D" stroke-width="1.5" fill="none"/>
 
       <!-- Hovering Quadcopter -->
       <g transform="translate(124, 48)">
@@ -137,7 +137,7 @@
           <animate attributeName="opacity" values="0.08;0.24;0.08" dur="1.6s" repeatCount="indefinite"/>
         </polygon>
         <!-- Arms & Body -->
-        <line x1="-38" y1="0" x2="38" y2="0" stroke="#94A3B8" stroke-width="2.5"/>
+        <line x1="-38" y1="0" x2="38" y2="0" stroke="#8B949E" stroke-width="2.5"/>
         <rect x="-14" y="-7" width="28" height="14" rx="4" fill="#0A192F" stroke="#00F5A0" stroke-width="1.6"/>
         <circle cx="0" cy="0" r="3" fill="#00F5A0" filter="url(#pGlow)"/>
 
@@ -154,40 +154,40 @@
           </line>
         </g>
       </g>
-      <text x="18" y="20" fill="#64748B" font-size="9" class="mono">ALT: 12.4m · SLAM LOCK</text>
+      <text x="18" y="20" fill="#6E7681" font-size="9" class="mono">ALT: 12.4m · SLAM LOCK</text>
     </g>
 
     <text x="20" y="166" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="1" class="mono">03 // UAV &amp; ROBOTICS</text>
-    <text x="20" y="190" fill="#F8FAFC" font-size="16" font-weight="700" class="sans">Flight Control &amp; SLAM</text>
-    <text x="20" y="212" fill="#94A3B8" font-size="11.5" class="sans">ArduPilot · MAVLink · LiDAR</text>
-    <text x="20" y="232" fill="#64748B" font-size="10.5" class="mono">1st SVIT Drone · Boeing Top 14</text>
+    <text x="20" y="190" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">Flight Control &amp; SLAM</text>
+    <text x="20" y="212" fill="#8B949E" font-size="11.5" class="sans">ArduPilot · MAVLink · LiDAR</text>
+    <text x="20" y="232" fill="#6E7681" font-size="10.5" class="mono">1st SVIT Drone · Boeing Top 14</text>
   </g>
 
   <!-- PILLAR 4: FULL-STACK & MOBILE ENGINEERING -->
   <g transform="translate(912, 0)">
-    <rect x="1.5" y="1.5" width="286" height="252" rx="14" fill="url(#pBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="1.5" y="1.5" width="286" height="252" rx="14" fill="url(#pBg)" stroke="#30363D" stroke-width="1.5"/>
     <rect x="2" y="2" width="285" height="2.5" rx="1" fill="#A78BFA" opacity="0.85"/>
 
     <g transform="translate(18, 22)">
-      <rect x="0" y="0" width="250" height="114" rx="10" fill="#05080F" stroke="#132238"/>
+      <rect x="0" y="0" width="250" height="114" rx="10" fill="#0D1117" stroke="#21262D"/>
       <!-- 3-Tier Architecture Pipeline -->
       <rect x="16" y="34" width="54" height="44" rx="6" fill="#0A192F" stroke="#A78BFA" stroke-width="1.5"/>
-      <text x="43" y="54" text-anchor="middle" fill="#E2E8F0" font-size="9.5" font-weight="700" class="mono">UI</text>
+      <text x="43" y="54" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">UI</text>
       <text x="43" y="68" text-anchor="middle" fill="#A78BFA" font-size="8.5" class="mono">React</text>
 
       <rect x="98" y="34" width="54" height="44" rx="6" fill="#0A192F" stroke="#00D9F5" stroke-width="1.5"/>
-      <text x="125" y="54" text-anchor="middle" fill="#E2E8F0" font-size="9.5" font-weight="700" class="mono">API</text>
+      <text x="125" y="54" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">API</text>
       <text x="125" y="68" text-anchor="middle" fill="#00D9F5" font-size="8.5" class="mono">FastAPI</text>
 
       <rect x="180" y="34" width="54" height="44" rx="6" fill="#0A192F" stroke="#00F5A0" stroke-width="1.5"/>
-      <text x="207" y="54" text-anchor="middle" fill="#E2E8F0" font-size="9.5" font-weight="700" class="mono">DATA</text>
+      <text x="207" y="54" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">DATA</text>
       <text x="207" y="68" text-anchor="middle" fill="#00F5A0" font-size="8.5" class="mono">Postgres</text>
 
       <!-- Connections + Packets -->
-      <line x1="70" y1="50" x2="98" y2="50" stroke="#1E3A5F" stroke-width="1.5"/>
-      <line x1="70" y1="62" x2="98" y2="62" stroke="#1E3A5F" stroke-width="1.5"/>
-      <line x1="152" y1="50" x2="180" y2="50" stroke="#1E3A5F" stroke-width="1.5"/>
-      <line x1="152" y1="62" x2="180" y2="62" stroke="#1E3A5F" stroke-width="1.5"/>
+      <line x1="70" y1="50" x2="98" y2="50" stroke="#30363D" stroke-width="1.5"/>
+      <line x1="70" y1="62" x2="98" y2="62" stroke="#30363D" stroke-width="1.5"/>
+      <line x1="152" y1="50" x2="180" y2="50" stroke="#30363D" stroke-width="1.5"/>
+      <line x1="152" y1="62" x2="180" y2="62" stroke="#30363D" stroke-width="1.5"/>
 
       <circle r="3" fill="#00F5A0" filter="url(#pGlow)">
         <animateMotion dur="2.2s" repeatCount="indefinite" path="M 70 50 L 98 50 L 152 50 L 180 50"/>
@@ -195,12 +195,12 @@
       <circle r="3" fill="#A78BFA" filter="url(#pGlow)">
         <animateMotion dur="2.2s" repeatCount="indefinite" path="M 180 62 L 152 62 L 98 62 L 70 62"/>
       </circle>
-      <text x="125" y="20" text-anchor="middle" fill="#64748B" font-size="9" class="mono">200 OK · ASYNC PIPELINE</text>
+      <text x="125" y="20" text-anchor="middle" fill="#6E7681" font-size="9" class="mono">200 OK · ASYNC PIPELINE</text>
     </g>
 
     <text x="20" y="166" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="1" class="mono">04 // FULL-STACK</text>
-    <text x="20" y="190" fill="#F8FAFC" font-size="16" font-weight="700" class="sans">Web, Mobile &amp; Desktop</text>
-    <text x="20" y="212" fill="#94A3B8" font-size="11.5" class="sans">TypeScript · React · Flask · Docker</text>
-    <text x="20" y="232" fill="#64748B" font-size="10.5" class="mono">Cloudflare · Vercel · Electron</text>
+    <text x="20" y="190" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">Web, Mobile &amp; Desktop</text>
+    <text x="20" y="212" fill="#8B949E" font-size="11.5" class="sans">TypeScript · React · Flask · Docker</text>
+    <text x="20" y="232" fill="#6E7681" font-size="10.5" class="mono">Cloudflare · Vercel · Electron</text>
   </g>
 </svg>

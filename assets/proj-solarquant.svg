@@ -1,8 +1,8 @@
 <svg width="580" height="195" viewBox="0 0 580 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SolarQuant ML Forecasting">
   <defs>
     <linearGradient id="cBg2" x1="0" y1="0" x2="580" y2="195" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#06090F"/>
-      <stop offset="100%" stop-color="#0C1524"/>
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131922"/>
     </linearGradient>
     <filter id="g2" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
@@ -19,16 +19,16 @@
     }
   </style>
 
-  <rect x="1.5" y="1.5" width="577" height="192" rx="14" fill="url(#cBg2)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="577" height="192" rx="14" fill="url(#cBg2)" stroke="#30363D" stroke-width="1.5"/>
   <rect x="2" y="2" width="576" height="2" rx="1" fill="#F59E0B" opacity="0.85"/>
 
   <text x="24" y="34" fill="#F59E0B" font-size="10.5" font-weight="700" letter-spacing="1" class="mono">PYTHON ML // SOLAR FORECASTING</text>
-  <text x="24" y="64" fill="#F8FAFC" font-size="21" font-weight="800" class="sans">SolarQuant</text>
-  <text x="24" y="88" fill="#94A3B8" font-size="12" class="sans">End-to-end solar ML pipeline with model</text>
-  <text x="24" y="106" fill="#94A3B8" font-size="12" class="sans">card, training logs &amp; prediction artefacts.</text>
+  <text x="24" y="64" fill="#F0F6FC" font-size="21" font-weight="800" class="sans">SolarQuant</text>
+  <text x="24" y="88" fill="#8B949E" font-size="12" class="sans">End-to-end solar ML pipeline with model</text>
+  <text x="24" y="106" fill="#8B949E" font-size="12" class="sans">card, training logs &amp; prediction artefacts.</text>
 
   <g transform="translate(24, 134)">
-    <rect x="0" y="0" width="64" height="22" rx="6" fill="#0B192C" stroke="#1E3A5F"/><text x="32" y="14.5" text-anchor="middle" fill="#00D9F5" font-size="10" font-weight="600" class="mono">Python</text>
+    <rect x="0" y="0" width="64" height="22" rx="6" fill="#0B192C" stroke="#30363D"/><text x="32" y="14.5" text-anchor="middle" fill="#00D9F5" font-size="10" font-weight="600" class="mono">Python</text>
     <rect x="72" y="0" width="82" height="22" rx="6" fill="#1F1607" stroke="#F59E0B" stroke-opacity="0.45"/><text x="113" y="14.5" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="600" class="mono">ML Pipeline</text>
     <rect x="162" y="0" width="84" height="22" rx="6" fill="#071B1E" stroke="#00F5A0" stroke-opacity="0.4"/><text x="204" y="14.5" text-anchor="middle" fill="#00F5A0" font-size="10" font-weight="600" class="mono">Model Card</text>
   </g>
@@ -36,7 +36,7 @@
 
   <!-- Right Animated Solar + Prediction Curve -->
   <g transform="translate(338, 22)">
-    <rect x="0" y="0" width="218" height="150" rx="10" fill="#05080F" stroke="#1E3A5F" stroke-width="1.3"/>
+    <rect x="0" y="0" width="218" height="150" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.3"/>
     <!-- Rotating Sun Core -->
     <g transform="translate(178, 34)">
       <circle cx="0" cy="0" r="12" fill="#F59E0B" opacity="0.22">
@@ -53,12 +53,12 @@
     <!-- Grid Lines -->
     <line x1="16" y1="60" x2="200" y2="60" stroke="#111C2E" stroke-dasharray="3 3"/>
     <line x1="16" y1="90" x2="200" y2="90" stroke="#111C2E" stroke-dasharray="3 3"/>
-    <line x1="16" y1="120" x2="200" y2="120" stroke="#1E293B"/>
+    <line x1="16" y1="120" x2="200" y2="120" stroke="#30363D"/>
 
     <!-- Bell-Curve Solar Output Forecast -->
     <path d="M 16 120 Q 62 118, 86 78 T 136 52 T 182 116 L 200 120" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 3" fill="none" opacity="0.65"/>
     <path d="M 16 120 Q 64 114, 88 74 T 138 48 T 184 115 L 200 120" stroke="#00F5A0" stroke-width="2.4" fill="none" filter="url(#g2)" class="predCurve"/>
-    <text x="16" y="24" fill="#94A3B8" font-size="9" class="mono">kW FORECAST // R²</text>
+    <text x="16" y="24" fill="#8B949E" font-size="9" class="mono">kW FORECAST // R²</text>
     <text x="16" y="138" fill="#00F5A0" font-size="8.5" class="mono">● PRED</text>
     <text x="68" y="138" fill="#F59E0B" font-size="8.5" class="mono">● ACTUAL</text>
   </g>

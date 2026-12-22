@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Animated Multi-Domain Hero Banner -->
+<!-- Animated Multi-Domain Hero Banner (GitHub Dark Native Theme) -->
 <a href="https://shrish.work.gd">
-  <img src="./assets/hero-banner.svg" alt="Shrish Rahul Hukkeri — AI, Edge IoT, UAV & Full-Stack Systems" width="100%" />
+  <img src="./assets/hero.svg" alt="Shrish Rahul Hukkeri — AI, Edge IoT, UAV & Full-Stack Systems" width="100%" />
 </a>
 
 <br />
@@ -12,15 +12,17 @@
 
 <br /><br />
 
-<!-- Socials & Direct Links -->
+<!-- Unified GitHub-Native Socials Bar -->
 <a href="https://shrish.work.gd">
-  <img src="https://img.shields.io/badge/Portfolio-shrish.work.gd-00F5A0?style=for-the-badge&logo=vercel&logoColor=06090F&labelColor=0D1117" alt="Portfolio" />
+  <img src="./assets/social-portfolio.svg" alt="Portfolio shrish.work.gd" height="36" />
 </a>
+&nbsp;
 <a href="https://linkedin.com/in/shrish-hukkeri">
-  <img src="https://img.shields.io/badge/LinkedIn-shrish--hukkeri-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="./assets/social-linkedin.svg" alt="LinkedIn shrish-hukkeri" height="36" />
 </a>
+&nbsp;
 <a href="mailto:shrishrhukkeri@gmail.com">
-  <img src="https://img.shields.io/badge/Email-shrishrhukkeri%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="./assets/social-email.svg" alt="Email shrishrhukkeri@gmail.com" height="36" />
 </a>
 
 </div>
@@ -29,7 +31,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-## `01 // ENGINEERING DOMAINS`
+### `01 · Engineering Domains`
 
 <div align="center">
   <img src="./assets/pillars-showcase.svg" alt="4-Pillar Engineering Animation Matrix: AI/CV, Edge IoT, UAV/SLAM, Full-Stack" width="100%" />
@@ -39,17 +41,32 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-## `02 // IEEE RESEARCH & MILESTONES`
+### `02 · IEEE Research & Milestones`
 
 <div align="center">
   <img src="./assets/research-showcase.svg" alt="IEEE Conference Publications & National Honors" width="100%" />
 </div>
 
+<details>
+<summary><b>View Experience &amp; Leadership Timeline (RNSIT · Samsung IoT · Pantech.AI · Zepco UAV · Antariksh)</b></summary>
+<br />
+
+| Role | Organization | Period | Focus |
+| :--- | :--- | :--- | :--- |
+| **Technical Head** | Antariksh Space Club, RNSIT | 2026 — Present | Web, embedded, IoT, robotics, GIS & satellite data processing |
+| **AI & Robotics Intern** | Pantech.AI | Jun 2026 | Real-time YOLO detection (>90% acc.), LiDAR fusion & SLAM on RPi |
+| **IoT Intern** | Samsung Innovation Campus | Sep 2025 — May 2026 | Ranked **Top 15 / 450+**; cloud-connected sensor telemetry pipelines |
+| **Research Assistant** | CSE Dept., RNSIT | Aug 2025 — Apr 2026 | **1st RA in CSE Dept.**; Computer Vision, Affective Computing & Edge IoMT |
+| **Head — Drone & UAV Team** | Zepco & CDDT, RNSIT | 2025 — Present | UAV design, sensor fusion & flight controls (**1st SVIT Drone Expo**) |
+| **Embedded Systems Intern** | Pantech.AI | Jun 2025 | Shipped 5+ Arduino & ESP32 hardware-software prototypes |
+
+</details>
+
 <br />
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-## `03 // FEATURED PUBLIC BUILDS`
+### `03 · Featured Public Builds`
 
 <div align="center">
 <table>
@@ -96,7 +113,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-## `04 // TECH STACK`
+### `04 · Tech Stack`
 
 <div align="center">
 
@@ -159,7 +176,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-## `05 // GITHUB TELEMETRY & STREAK`
+### `05 · GitHub Telemetry & Live Activity`
 
 <div align="center">
 
@@ -175,6 +192,16 @@
 </table>
 
 <br />
+
+<!-- 52-Week Contribution Velocity Skyline -->
+<img src="./assets/activity-pulse.svg" alt="52-Week Contribution Velocity" width="100%" />
+
+<br /><br />
+
+<!-- Live Public Ship Log -->
+<img src="./assets/recent-activity.svg" alt="Recent Public Ship Log" width="100%" />
+
+<br /><br />
 
 <!-- Animated Contribution Snake (Auto-generated via GitHub Actions) -->
 <picture>

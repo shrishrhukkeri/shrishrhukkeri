@@ -1,0 +1,17 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shrish Rahul Hukkeri Monogram">
+  <defs>
+    <linearGradient id="avBg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#141C27"/>
+    </linearGradient>
+    <linearGradient id="avAccent" x1="90" y1="90" x2="310" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5A0"/>
+      <stop offset="100%" stop-color="#58A6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="80" fill="url(#avBg)"/>
+  <circle cx="200" cy="200" r="142" stroke="#21262D" stroke-width="2" stroke-dasharray="6 8"/>
+  <circle cx="200" cy="200" r="120" stroke="url(#avAccent)" stroke-width="3" opacity="0.85"/>
+  <text x="200" y="228" text-anchor="middle" fill="#F0F6FC" font-size="112" font-weight="800" letter-spacing="-4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">SH</text>
+  <circle cx="200" cy="80" r="6" fill="#00F5A0"/>
+</svg>
