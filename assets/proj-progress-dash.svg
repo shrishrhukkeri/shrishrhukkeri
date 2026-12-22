@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="cBg6" x1="0" y1="0" x2="580" y2="195" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
     <linearGradient id="barG6" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#DBC481"/>
@@ -35,19 +35,19 @@
     <text x="16" y="22" fill="#8B949E" font-size="9" class="mono">MILESTONE TRACKER</text>
 
     <text x="16" y="46" fill="#E6EDF3" font-size="9" class="mono">PHASE 01 · HARDWARE</text>
-    <rect x="16" y="52" width="186" height="8" rx="4" fill="#111C2E"/>
+    <rect x="16" y="52" width="186" height="8" rx="4" fill="#161B22"/>
     <rect x="16" y="52" width="174" height="8" rx="4" fill="url(#barG6)">
       <animate attributeName="width" values="40;174;174" dur="3.2s" repeatCount="indefinite"/>
     </rect>
 
     <text x="16" y="80" fill="#E6EDF3" font-size="9" class="mono">PHASE 02 · FIRMWARE</text>
-    <rect x="16" y="86" width="186" height="8" rx="4" fill="#111C2E"/>
+    <rect x="16" y="86" width="186" height="8" rx="4" fill="#161B22"/>
     <rect x="16" y="86" width="152" height="8" rx="4" fill="url(#barG6)">
       <animate attributeName="width" values="30;152;152" dur="3.2s" begin="0.3s" repeatCount="indefinite"/>
     </rect>
 
     <text x="16" y="114" fill="#E6EDF3" font-size="9" class="mono">PHASE 03 · TELEMETRY</text>
-    <rect x="16" y="120" width="186" height="8" rx="4" fill="#111C2E"/>
+    <rect x="16" y="120" width="186" height="8" rx="4" fill="#161B22"/>
     <rect x="16" y="120" width="128" height="8" rx="4" fill="#EAE4D3">
       <animate attributeName="width" values="25;128;128" dur="3.2s" begin="0.6s" repeatCount="indefinite"/>
     </rect>

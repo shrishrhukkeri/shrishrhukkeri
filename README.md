@@ -1,9 +1,7 @@
 <div align="center">
 
-<!-- Animated Multi-Domain Hero Banner (Charcoal & Champagne Gold Theme) -->
-<a href="https://shrish.work.gd">
-  <img src="./assets/hero.svg" alt="Shrish Rahul Hukkeri — AI, Edge IoT, UAV & Full-Stack Systems" width="100%" />
-</a>
+<!-- Animated Multi-Domain Hero Banner (Obsidian & Champagne Gold) -->
+<a href="https://shrish.work.gd"><img src="./assets/hero.svg" alt="Shrish Rahul Hukkeri — AI, Edge IoT, UAV & Full-Stack Systems" width="100%" /></a>
 
 <br />
 
@@ -12,18 +10,8 @@
 
 <br /><br />
 
-<!-- Unified Charcoal & Gold Socials Bar -->
-<a href="https://shrish.work.gd">
-  <img src="./assets/social-portfolio.svg" alt="Portfolio shrish.work.gd" height="36" />
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/shrish-hukkeri">
-  <img src="./assets/social-linkedin.svg" alt="LinkedIn shrish-hukkeri" height="36" />
-</a>
-&nbsp;
-<a href="mailto:shrishrhukkeri@gmail.com">
-  <img src="./assets/social-email.svg" alt="Email shrishrhukkeri@gmail.com" height="36" />
-</a>
+<!-- Unified Socials Bar (Zero whitespace inside anchor tags) -->
+<a href="https://shrish.work.gd"><img src="./assets/social-portfolio.svg" alt="Portfolio shrish.work.gd" height="36" /></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/shrish-hukkeri"><img src="./assets/social-linkedin.svg" alt="LinkedIn shrish-hukkeri" height="36" /></a>&nbsp;&nbsp;<a href="mailto:shrishrhukkeri@gmail.com"><img src="./assets/social-email.svg" alt="Email shrishrhukkeri@gmail.com" height="36" /></a>
 
 </div>
 
@@ -31,7 +19,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-### `01 · Engineering Domains`
+### 01 · Engineering Domains
 
 <div align="center">
   <img src="./assets/pillars-showcase.svg" alt="4-Pillar Engineering Animation Matrix: AI/CV, Edge IoT, UAV/SLAM, Full-Stack" width="100%" />
@@ -41,7 +29,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-### `02 · IEEE Research & Milestones`
+### 02 · IEEE Research & Milestones
 
 <div align="center">
   <img src="./assets/research-showcase.svg" alt="IEEE Conference Publications & National Honors" width="100%" />
@@ -66,45 +54,21 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-### `03 · Featured Public Builds`
+### 03 · Featured Public Builds
 
 <div align="center">
 <table>
 <tr>
-<td width="50%" align="center">
-  <a href="https://github.com/shrishrhukkeri/my-website">
-    <img src="./assets/proj-portfolio.svg" alt="my-website Portfolio" width="100%" />
-  </a>
-</td>
-<td width="50%" align="center">
-  <a href="https://github.com/shrishrhukkeri/SolarQuant">
-    <img src="./assets/proj-solarquant.svg" alt="SolarQuant Forecasting Pipeline" width="100%" />
-  </a>
-</td>
+<td width="50%" align="center"><a href="https://github.com/shrishrhukkeri/my-website"><img src="./assets/proj-portfolio.svg" alt="my-website Portfolio" width="100%" /></a></td>
+<td width="50%" align="center"><a href="https://github.com/shrishrhukkeri/SolarQuant"><img src="./assets/proj-solarquant.svg" alt="SolarQuant Forecasting Pipeline" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%" align="center">
-  <a href="https://github.com/shrishrhukkeri/HumanTone">
-    <img src="./assets/proj-humantone.svg" alt="HumanTone NLP Engine" width="100%" />
-  </a>
-</td>
-<td width="50%" align="center">
-  <a href="https://github.com/shrishrhukkeri/Expo-Go">
-    <img src="./assets/proj-expogo.svg" alt="Expo-Go AR/VR App" width="100%" />
-  </a>
-</td>
+<td width="50%" align="center"><a href="https://github.com/shrishrhukkeri/HumanTone"><img src="./assets/proj-humantone.svg" alt="HumanTone NLP Engine" width="100%" /></a></td>
+<td width="50%" align="center"><a href="https://github.com/shrishrhukkeri/Expo-Go"><img src="./assets/proj-expogo.svg" alt="Expo-Go AR/VR App" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%" align="center">
-  <a href="https://github.com/shrishrhukkeri/DAIL">
-    <img src="./assets/proj-dail.svg" alt="DAIL Full-Stack TypeScript App" width="100%" />
-  </a>
-</td>
-<td width="50%" align="center">
-  <a href="https://github.com/shrishrhukkeri/rnsit-progress-dash">
-    <img src="./assets/proj-progress-dash.svg" alt="rnsit-progress-dash" width="100%" />
-  </a>
-</td>
+<td width="50%" align="center"><a href="https://github.com/shrishrhukkeri/DAIL"><img src="./assets/proj-dail.svg" alt="DAIL Full-Stack TypeScript App" width="100%" /></a></td>
+<td width="50%" align="center"><a href="https://github.com/shrishrhukkeri/rnsit-progress-dash"><img src="./assets/proj-progress-dash.svg" alt="rnsit-progress-dash" width="100%" /></a></td>
 </tr>
 </table>
 </div>
@@ -113,62 +77,62 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-### `04 · Tech Stack`
+### 04 · Tech Stack
 
 <div align="center">
 
 #### Languages
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=DBC481)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=DBC481)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=DBC481)
-![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&logo=cplusplus&logoColor=DBC481)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=DBC481)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=DBC481)
-![Bash](https://img.shields.io/badge/Bash_Script-161B22?style=for-the-badge&logo=gnubash&logoColor=DBC481)
-![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=postgresql&logoColor=DBC481)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash_Script-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 #### AI / ML & Computer Vision
-![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=DBC481)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-161B22?style=for-the-badge&logo=scikitlearn&logoColor=DBC481)
-![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&logo=opencv&logoColor=DBC481)
-![YOLO](https://img.shields.io/badge/YOLO-161B22?style=for-the-badge&logo=yolo&logoColor=DBC481)
-![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=DBC481)
-![NumPy](https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=DBC481)
-![Ollama](https://img.shields.io/badge/Ollama-161B22?style=for-the-badge&logo=ollama&logoColor=DBC481)
-![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=DBC481)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=00FFFF)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-18181B?style=for-the-badge&logo=ollama&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 #### Web, Mobile & Desktop
-![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=DBC481)
-![React Native](https://img.shields.io/badge/React_Native-161B22?style=for-the-badge&logo=react&logoColor=DBC481)
-![Expo](https://img.shields.io/badge/Expo-161B22?style=for-the-badge&logo=expo&logoColor=DBC481)
-![Vite](https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=DBC481)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=DBC481)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-161B22?style=for-the-badge&logo=framer&logoColor=DBC481)
-![Three.js](https://img.shields.io/badge/Three.js-161B22?style=for-the-badge&logo=threedotjs&logoColor=DBC481)
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=DBC481)
-![Flask](https://img.shields.io/badge/Flask-161B22?style=for-the-badge&logo=flask&logoColor=DBC481)
-![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=DBC481)
-![Electron](https://img.shields.io/badge/Electron-161B22?style=for-the-badge&logo=electron&logoColor=DBC481)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-18181B?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-18181B?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9)
 
 #### IoT, Embedded & UAV
-![ESP32](https://img.shields.io/badge/ESP32-161B22?style=for-the-badge&logo=espressif&logoColor=DBC481)
-![Arduino](https://img.shields.io/badge/Arduino-161B22?style=for-the-badge&logo=arduino&logoColor=DBC481)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-161B22?style=for-the-badge&logo=raspberrypi&logoColor=DBC481)
-![MQTT](https://img.shields.io/badge/MQTT-161B22?style=for-the-badge&logo=mqtt&logoColor=DBC481)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 
 #### Databases, Cloud & DevOps
-![PostgreSQL](https://img.shields.io/badge/Postgres-161B22?style=for-the-badge&logo=postgresql&logoColor=DBC481)
-![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=DBC481)
-![Supabase](https://img.shields.io/badge/Supabase-161B22?style=for-the-badge&logo=supabase&logoColor=DBC481)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-161B22?style=for-the-badge&logo=cloudflare&logoColor=DBC481)
-![Vercel](https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=DBC481)
-![Render](https://img.shields.io/badge/Render-161B22?style=for-the-badge&logo=render&logoColor=DBC481)
-![Netlify](https://img.shields.io/badge/Netlify-161B22?style=for-the-badge&logo=netlify&logoColor=DBC481)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=DBC481)
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=DBC481)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=DBC481)
-![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=DBC481)
-![Figma](https://img.shields.io/badge/Figma-161B22?style=for-the-badge&logo=figma&logoColor=DBC481)
+![PostgreSQL](https://img.shields.io/badge/Postgres-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-18181B?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
 
@@ -176,18 +140,14 @@
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
-### `05 · GitHub Telemetry & Live Activity`
+### 05 · GitHub Telemetry & Live Activity
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%" align="center">
-  <img src="./assets/stats-streak.svg" alt="GitHub Contributions & Streak Telemetry" width="100%" />
-</td>
-<td width="50%" align="center">
-  <img src="./assets/top-languages.svg" alt="Public Codebase Languages Telemetry" width="100%" />
-</td>
+<td width="50%" align="center"><img src="./assets/stats-streak.svg" alt="GitHub Contributions & Streak Telemetry" width="100%" /></td>
+<td width="50%" align="center"><img src="./assets/top-languages.svg" alt="Public Codebase Languages Telemetry" width="100%" /></td>
 </tr>
 </table>
 

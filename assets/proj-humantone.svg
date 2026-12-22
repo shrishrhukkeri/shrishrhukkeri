@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="cBg3" x1="0" y1="0" x2="580" y2="195" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
   </defs>
   <style>

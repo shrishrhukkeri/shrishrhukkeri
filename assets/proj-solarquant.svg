@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="cBg2" x1="0" y1="0" x2="580" y2="195" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
     <filter id="g2" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="1.1" result="blur"/>
@@ -51,8 +51,8 @@
     </g>
 
     <!-- Grid Lines -->
-    <line x1="16" y1="60" x2="200" y2="60" stroke="#111C2E" stroke-dasharray="3 3"/>
-    <line x1="16" y1="90" x2="200" y2="90" stroke="#111C2E" stroke-dasharray="3 3"/>
+    <line x1="16" y1="60" x2="200" y2="60" stroke="#161B22" stroke-dasharray="3 3"/>
+    <line x1="16" y1="90" x2="200" y2="90" stroke="#161B22" stroke-dasharray="3 3"/>
     <line x1="16" y1="120" x2="200" y2="120" stroke="#30363D"/>
 
     <!-- Bell-Curve Solar Output Forecast -->

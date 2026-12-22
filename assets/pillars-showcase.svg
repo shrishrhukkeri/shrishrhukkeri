@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="pBg" x1="0" y1="0" x2="0" y2="255" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
     <filter id="pGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="1.1" result="blur"/>

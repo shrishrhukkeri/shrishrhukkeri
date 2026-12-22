@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate GitHub-native dark telemetry SVG cards for @shrishrhukkeri."""
+"""Generate subtle Obsidian & Champagne Gold telemetry SVG cards for @shrishrhukkeri."""
 
 from __future__ import annotations
 
@@ -14,6 +14,13 @@ GRAPHQL_URL = "https://api.github.com/graphql"
 USERNAME = os.environ.get("GITHUB_ACTOR_LOGIN", "shrishrhukkeri")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets")
+
+GOLD = "#D6BE7B"
+GOLD_LIGHT = "#EAD79C"
+GOLD_MUTED = "#9E8950"
+TEXT_PRIMARY = "#E6EDF3"
+TEXT_MUTED = "#8B949E"
+TEXT_DIM = "#6E7681"
 
 
 def graphql(query: str, variables: dict | None = None) -> dict:
@@ -83,7 +90,6 @@ def fetch_profile_metrics(username: str) -> dict:
     created_year = datetime.fromisoformat(base["createdAt"].replace("Z", "+00:00")).year
     now = datetime.now(timezone.utc)
 
-    # Extract recent 52-week rolling window from default collection
     rolling_cal = base["contributionsCollection"]["contributionCalendar"]
     weekly_totals: list[tuple[str, int]] = []
     active_days_year = 0
@@ -178,15 +184,12 @@ def fetch_profile_metrics(username: str) -> dict:
     public_repo_count = base["repositories"]["totalCount"]
     total_stars = sum(r["stargazerCount"] for r in repos)
     lang_sizes: dict[str, int] = {}
-    lang_colors: dict[str, str] = {}
     recent_projects: list[dict] = []
 
     for repo in repos:
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
-            color = edge["node"]["color"] or "#EAE4D3"
             lang_sizes[name] = lang_sizes.get(name, 0) + edge["size"]
-            lang_colors[name] = color
 
         if repo["name"].lower() != username.lower() and len(recent_projects) < 4:
             hist = (
@@ -201,7 +204,6 @@ def fetch_profile_metrics(username: str) -> dict:
                 {
                     "name": repo["name"],
                     "lang": pl.get("name") or "Code",
-                    "color": pl.get("color") or "#EAE4D3",
                     "message": msg,
                     "date": pushed_dt.strftime("%b %d, %Y"),
                 }
@@ -214,8 +216,6 @@ def fetch_profile_metrics(username: str) -> dict:
         "total_contributions": total_contributions,
         "year_contributions": rolling_cal["totalContributions"],
         "year_commits": cc["totalCommitContributions"],
-        "year_prs": cc["totalPullRequestContributions"],
-        "year_repos_created": cc["totalRepositoryContributions"],
         "active_days_year": active_days_year,
         "weekly_totals": weekly_totals,
         "current_streak": cur_streak,
@@ -226,7 +226,6 @@ def fetch_profile_metrics(username: str) -> dict:
         "public_repos": public_repo_count,
         "total_stars": total_stars,
         "lang_sizes": lang_sizes,
-        "lang_colors": lang_colors,
         "recent_projects": recent_projects,
         "updated_utc": now.strftime("%Y-%m-%d %H:%M UTC"),
     }
@@ -259,74 +258,63 @@ def render_streak_svg(m: dict) -> str:
   <defs>
     <linearGradient id="cardBg" x1="0" y1="0" x2="580" y2="215" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
     <linearGradient id="topAccent" x1="0" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#C4A862" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#DBC481"/>
-      <stop offset="70%" stop-color="#EAE4D3"/>
-      <stop offset="100%" stop-color="#EAE4D3" stop-opacity="0"/>
+      <stop offset="0%" stop-color="{GOLD}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="{GOLD}" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="{GOLD}" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ringGrad" x1="0" y1="-44" x2="0" y2="44" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#DBC481"/>
-      <stop offset="100%" stop-color="#EAE4D3"/>
+      <stop offset="0%" stop-color="{GOLD_LIGHT}"/>
+      <stop offset="100%" stop-color="{GOLD_MUTED}"/>
     </linearGradient>
-    <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="1.2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
   <style>
     .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; }}
     .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; }}
-    .flame {{ animation: flicker 2.4s ease-in-out infinite; }}
+    .flame {{ animation: flicker 2.8s ease-in-out infinite; }}
     @keyframes flicker {{
-      0%, 100% {{ opacity: 0.78; transform: scale(1); }}
-      50% {{ opacity: 1; transform: scale(1.06); }}
+      0%, 100% {{ opacity: 0.72; transform: scale(1); }}
+      50% {{ opacity: 1; transform: scale(1.04); }}
     }}
   </style>
 
   <rect x="1" y="1" width="578" height="213" rx="12" fill="url(#cardBg)" stroke="#30363D" stroke-width="1"/>
-  <rect x="1" y="1" width="578" height="2" rx="1" fill="url(#topAccent)" opacity="0.7"/>
+  <rect x="1" y="1" width="578" height="1.5" rx="1" fill="url(#topAccent)"/>
 
-  <circle cx="22" cy="21" r="3" fill="#C4A862"/>
-  <text x="32" y="25" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">CONTRIBUTION TELEMETRY // @{escape(USERNAME)}</text>
+  <circle cx="22" cy="21" r="2.8" fill="{GOLD}"/>
+  <text x="32" y="25" fill="{TEXT_MUTED}" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">CONTRIBUTION TELEMETRY // @{escape(USERNAME)}</text>
 
   <line x1="193" y1="48" x2="193" y2="188" stroke="#21262D" stroke-width="1"/>
   <line x1="387" y1="48" x2="387" y2="188" stroke="#21262D" stroke-width="1"/>
 
-  <!-- Total Contributions -->
   <g transform="translate(97, 0)">
-    <text x="0" y="96" text-anchor="middle" fill="#DBC481" font-size="34" font-weight="800" class="sans">{total_str}</text>
-    <text x="0" y="126" text-anchor="middle" fill="#E6EDF3" font-size="12.5" font-weight="600" class="sans">Total Contributions</text>
-    <text x="0" y="148" text-anchor="middle" fill="#8B949E" font-size="10.5" class="mono">{created_label} - Present</text>
+    <text x="0" y="96" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="34" font-weight="800" class="sans">{total_str}</text>
+    <text x="0" y="126" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="12.5" font-weight="600" class="sans">Total Contributions</text>
+    <text x="0" y="148" text-anchor="middle" fill="{TEXT_MUTED}" font-size="10.5" class="mono">{created_label} - Present</text>
     <rect x="-66" y="164" width="132" height="20" rx="10" fill="#161B22" stroke="#30363D"/>
-    <text x="0" y="177.5" text-anchor="middle" fill="#D4BE7A" font-size="9.5" font-weight="600" class="mono">{escape(repo_line)}</text>
+    <text x="0" y="177.5" text-anchor="middle" fill="{GOLD}" font-size="9.5" font-weight="600" class="mono">{escape(repo_line)}</text>
   </g>
 
-  <!-- Current Streak Ring -->
   <g transform="translate(290, 96)">
-    <circle cx="0" cy="0" r="40" stroke="#21262D" stroke-width="5"/>
-    <circle cx="0" cy="0" r="40" stroke="url(#ringGrad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="232 252" transform="rotate(-74)" filter="url(#neonGlow)"/>
+    <circle cx="0" cy="0" r="40" stroke="#21262D" stroke-width="4.5"/>
+    <circle cx="0" cy="0" r="40" stroke="url(#ringGrad)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="232 252" transform="rotate(-74)"/>
     <g transform="translate(0, -40)" class="flame">
       <circle cx="0" cy="0" r="10" fill="#0D1117"/>
-      <path d="M 0 -8 C 4 -3, 5.5 0.5, 4 4 C 3 6.5, 1.5 7.5, 0 7.5 C -2 7.5, -4 6, -4.5 3.5 C -5 1, -3 -2, -2 -3.5 C -1.5 -1.5, -0.5 -1, 0 -8 Z" fill="#DBC481" filter="url(#neonGlow)"/>
+      <path d="M 0 -8 C 4 -3, 5.5 0.5, 4 4 C 3 6.5, 1.5 7.5, 0 7.5 C -2 7.5, -4 6, -4.5 3.5 C -5 1, -3 -2, -2 -3.5 C -1.5 -1.5, -0.5 -1, 0 -8 Z" fill="{GOLD_LIGHT}"/>
     </g>
-    <text x="0" y="10" text-anchor="middle" fill="#EAE4D3" font-size="28" font-weight="800" class="sans">{cur_str}</text>
+    <text x="0" y="10" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="28" font-weight="800" class="sans">{cur_str}</text>
   </g>
-  <text x="290" y="160" text-anchor="middle" fill="#EAE4D3" font-size="13" font-weight="700" class="sans">Current Streak</text>
-  <text x="290" y="180" text-anchor="middle" fill="#8B949E" font-size="10.5" class="mono">{escape(cur_range)}</text>
+  <text x="290" y="160" text-anchor="middle" fill="{GOLD}" font-size="13" font-weight="700" class="sans">Current Streak</text>
+  <text x="290" y="180" text-anchor="middle" fill="{TEXT_MUTED}" font-size="10.5" class="mono">{escape(cur_range)}</text>
 
-  <!-- Longest Streak -->
   <g transform="translate(483, 0)">
-    <text x="0" y="96" text-anchor="middle" fill="#DBC481" font-size="34" font-weight="800" class="sans">{long_str}</text>
-    <text x="0" y="126" text-anchor="middle" fill="#E6EDF3" font-size="12.5" font-weight="600" class="sans">Longest Streak</text>
-    <text x="0" y="148" text-anchor="middle" fill="#8B949E" font-size="10" class="mono">{escape(long_range)}</text>
+    <text x="0" y="96" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="34" font-weight="800" class="sans">{long_str}</text>
+    <text x="0" y="126" text-anchor="middle" fill="{TEXT_PRIMARY}" font-size="12.5" font-weight="600" class="sans">Longest Streak</text>
+    <text x="0" y="148" text-anchor="middle" fill="{TEXT_MUTED}" font-size="10" class="mono">{escape(long_range)}</text>
     <rect x="-56" y="164" width="112" height="20" rx="10" fill="#161B22" stroke="#30363D"/>
-    <text x="0" y="177.5" text-anchor="middle" fill="#C4A862" font-size="9.5" font-weight="600" class="mono">AUTO-SYNCED</text>
+    <text x="0" y="177.5" text-anchor="middle" fill="{TEXT_MUTED}" font-size="9.5" font-weight="600" class="mono">AUTO-SYNCED</text>
   </g>
 </svg>
 '''
@@ -334,9 +322,11 @@ def render_streak_svg(m: dict) -> str:
 
 def render_languages_svg(m: dict) -> str:
     sizes: dict[str, int] = m["lang_sizes"]
-    colors: dict[str, str] = m["lang_colors"]
     total_bytes = sum(sizes.values()) or 1
     top = sorted(sizes.items(), key=lambda kv: kv[1], reverse=True)[:6]
+
+    # Harmonious champagne-gold-to-slate tonal palette
+    tones = ["#D6BE7B", "#EAD79C", "#A89662", "#8B949E", "#6E7681", "#484F58"]
 
     bar_w = 528.0
     bar_x = 26.0
@@ -348,23 +338,23 @@ def render_languages_svg(m: dict) -> str:
         w = (sz / shown_bytes) * bar_w
         if idx == len(top) - 1:
             w = max(0.0, (bar_x + bar_w) - cur_x)
-        col = colors.get(lang, "#EAE4D3")
-        segments.append(f'<rect x="{cur_x:.2f}" y="58" width="{w:.2f}" height="10" fill="{escape(col)}"/>')
+        col = tones[idx % len(tones)]
+        segments.append(f'<rect x="{cur_x:.2f}" y="58" width="{w:.2f}" height="10" fill="{col}"/>')
         cur_x += w
 
     legend_items = []
     for idx, (lang, sz) in enumerate(top):
         pct = (sz / total_bytes) * 100
-        col = colors.get(lang, "#EAE4D3")
+        col = tones[idx % len(tones)]
         col_idx = idx % 2
         row_idx = idx // 2
         lx = 28 + col_idx * 270
         ly = 96 + row_idx * 30
         legend_items.append(
             f'<g transform="translate({lx}, {ly})">'
-            f'<circle cx="6" cy="-4" r="5" fill="{escape(col)}"/>'
-            f'<text x="18" y="0" fill="#E6EDF3" font-size="12.5" font-weight="600" class="sans">{escape(lang)}</text>'
-            f'<text x="242" y="0" text-anchor="end" fill="#8B949E" font-size="11.5" font-weight="600" class="mono">{pct:.1f}%</text>'
+            f'<circle cx="6" cy="-4" r="4.5" fill="{col}"/>'
+            f'<text x="18" y="0" fill="{TEXT_PRIMARY}" font-size="12.5" font-weight="600" class="sans">{escape(lang)}</text>'
+            f'<text x="242" y="0" text-anchor="end" fill="{TEXT_MUTED}" font-size="11.5" font-weight="600" class="mono">{pct:.1f}%</text>'
             f'</g>'
         )
 
@@ -375,27 +365,26 @@ def render_languages_svg(m: dict) -> str:
   <defs>
     <linearGradient id="langBg" x1="0" y1="0" x2="580" y2="215" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
     <linearGradient id="topAccent2" x1="0" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#EAE4D3" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#EAE4D3"/>
-      <stop offset="70%" stop-color="#DBC481"/>
-      <stop offset="100%" stop-color="#DBC481" stop-opacity="0"/>
+      <stop offset="0%" stop-color="{GOLD}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="{GOLD}" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="{GOLD}" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="barClip">
       <rect x="26" y="58" width="528" height="10" rx="5"/>
     </clipPath>
     <linearGradient id="shimmerGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
     .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; }}
     .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; }}
-    .dotPulse {{ animation: dotP 2.2s ease-in-out infinite; }}
+    .dotPulse {{ animation: dotP 2.6s ease-in-out infinite; }}
     @keyframes dotP {{
       0%, 100% {{ opacity: 0.45; }}
       50% {{ opacity: 1; }}
@@ -403,25 +392,25 @@ def render_languages_svg(m: dict) -> str:
   </style>
 
   <rect x="1" y="1" width="578" height="213" rx="12" fill="url(#langBg)" stroke="#30363D" stroke-width="1"/>
-  <rect x="1" y="1" width="578" height="2" rx="1" fill="url(#topAccent2)" opacity="0.7"/>
+  <rect x="1" y="1" width="578" height="1.5" rx="1" fill="url(#topAccent2)"/>
 
-  <circle cx="26" cy="24" r="3" fill="#EAE4D3" class="dotPulse"/>
-  <text x="36" y="28" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">CODEBASE TELEMETRY // PUBLIC LANGUAGES</text>
-  <text x="554" y="28" text-anchor="end" fill="#C4A862" font-size="10" font-weight="600" class="mono">{escape(vol_str)} INDEXED</text>
+  <circle cx="26" cy="24" r="2.8" fill="{GOLD}" class="dotPulse"/>
+  <text x="36" y="28" fill="{TEXT_MUTED}" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">CODEBASE TELEMETRY // PUBLIC LANGUAGES</text>
+  <text x="554" y="28" text-anchor="end" fill="{GOLD}" font-size="10" font-weight="600" class="mono">{escape(vol_str)} INDEXED</text>
 
   <rect x="26" y="58" width="528" height="10" rx="5" fill="#161B22"/>
   <g clip-path="url(#barClip)">
     {''.join(segments)}
     <rect x="-120" y="58" width="120" height="10" fill="url(#shimmerGrad)">
-      <animate attributeName="x" values="-120;580" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="-120;580" dur="4s" repeatCount="indefinite"/>
     </rect>
   </g>
 
   {''.join(legend_items)}
 
   <line x1="26" y1="176" x2="554" y2="176" stroke="#21262D" stroke-width="1"/>
-  <text x="26" y="196" fill="#6E7681" font-size="10" class="mono">SCOPE: PUBLIC NON-FORK REPOSITORIES</text>
-  <text x="554" y="196" text-anchor="end" fill="#6E7681" font-size="10" class="mono">SYNCED: {escape(m['updated_utc'])}</text>
+  <text x="26" y="196" fill="{TEXT_DIM}" font-size="10" class="mono">SCOPE: PUBLIC NON-FORK REPOSITORIES</text>
+  <text x="554" y="196" text-anchor="end" fill="{TEXT_DIM}" font-size="10" class="mono">SYNCED: {escape(m['updated_utc'])}</text>
 </svg>
 '''
 
@@ -447,7 +436,6 @@ def render_activity_pulse_svg(m: dict) -> str:
         y = chart_bottom - (val / max_val) * (chart_h - 6)
         pts.append((x, y, val, ds))
 
-    # Smooth path via midpoint quadratic interpolation
     d_parts = [f"M {pts[0][0]:.1f} {pts[0][1]:.1f}"]
     for i in range(1, len(pts)):
         x0, y0 = pts[i - 1][0], pts[i - 1][1]
@@ -461,12 +449,11 @@ def render_activity_pulse_svg(m: dict) -> str:
     peak_pt = max(pts, key=lambda p: p[2])
     peak_label = f"PEAK: {peak_pt[2]} ({peak_pt[3][:7]})"
 
-    # Subtle vertical week bars
     bars = []
     for x, y, val, _ in pts:
         h = max(2.0, chart_bottom - y)
-        opacity = "0.22" if val > 0 else "0.06"
-        bars.append(f'<rect x="{x - 2.5:.1f}" y="{chart_bottom - h:.1f}" width="5" height="{h:.1f}" rx="2" fill="#C4A862" opacity="{opacity}"/>')
+        opacity = "0.20" if val > 0 else "0.05"
+        bars.append(f'<rect x="{x - 2.5:.1f}" y="{chart_bottom - h:.1f}" width="5" height="{h:.1f}" rx="2" fill="{GOLD}" opacity="{opacity}"/>')
 
     stats_pill = (
         f"12M: {m['year_contributions']} contribs  ·  "
@@ -474,68 +461,54 @@ def render_activity_pulse_svg(m: dict) -> str:
         f"{m['active_days_year']} active days"
     )
 
-    return f'''<svg width="1200" height="195" viewBox="0 0 1200 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="52-Week Contribution Skyline">
+    return f'''<svg width="1200" height="195" viewBox="0 0 1200 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="52-Week Contribution Velocity">
   <defs>
     <linearGradient id="pulseBg" x1="0" y1="0" x2="1200" y2="195" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
     <linearGradient id="areaGrad" x1="0" y1="60" x2="0" y2="155" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#DBC481" stop-opacity="0.28"/>
-      <stop offset="65%" stop-color="#EAE4D3" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="{GOLD}" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="{GOLD_MUTED}" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="lineGrad" x1="34" y1="0" x2="1166" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#EAE4D3"/>
-      <stop offset="50%" stop-color="#DBC481"/>
-      <stop offset="100%" stop-color="#EAE4D3"/>
+      <stop offset="0%" stop-color="{GOLD_MUTED}"/>
+      <stop offset="50%" stop-color="{GOLD_LIGHT}"/>
+      <stop offset="100%" stop-color="{GOLD_MUTED}"/>
     </linearGradient>
-    <filter id="pulseGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="1.2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
   <style>
     .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; }}
     .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; }}
-    .drawTrace {{ stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: drawSky 4.5s ease-out forwards; }}
-    .peakPing {{ animation: pingP 2.2s ease-out infinite; }}
-    @keyframes drawSky {{
-      to {{ stroke-dashoffset: 0; }}
-    }}
-    @keyframes pingP {{
-      0% {{ r: 4; opacity: 0.9; }}
-      100% {{ r: 14; opacity: 0; }}
-    }}
+    .drawTrace {{ stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: drawSky 4.2s ease-out forwards; }}
+    .peakPing {{ animation: pingP 2.6s ease-out infinite; }}
+    @keyframes drawSky {{ to {{ stroke-dashoffset: 0; }} }}
+    @keyframes pingP {{ 0% {{ r: 4; opacity: 0.85; }} 100% {{ r: 14; opacity: 0; }} }}
   </style>
 
   <rect x="1" y="1" width="1198" height="193" rx="12" fill="url(#pulseBg)" stroke="#30363D" stroke-width="1"/>
 
-  <circle cx="28" cy="28" r="3.5" fill="#DBC481"/>
-  <text x="40" y="32" fill="#E6EDF3" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">52-WEEK CONTRIBUTION VELOCITY</text>
+  <circle cx="28" cy="28" r="3" fill="{GOLD}"/>
+  <text x="40" y="32" fill="{TEXT_PRIMARY}" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">52-WEEK CONTRIBUTION VELOCITY</text>
 
   <rect x="760" y="15" width="412" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
-  <text x="966" y="31" text-anchor="middle" fill="#8B949E" font-size="10.5" font-weight="600" class="mono">{escape(stats_pill)}</text>
+  <text x="966" y="31" text-anchor="middle" fill="{TEXT_MUTED}" font-size="10.5" font-weight="600" class="mono">{escape(stats_pill)}</text>
 
-  <!-- Subtle Horizontal Baseline & Grid -->
   <line x1="34" y1="92" x2="1166" y2="92" stroke="#21262D" stroke-dasharray="3 4"/>
   <line x1="34" y1="122" x2="1166" y2="122" stroke="#21262D" stroke-dasharray="3 4"/>
   <line x1="34" y1="152" x2="1166" y2="152" stroke="#30363D"/>
 
   {''.join(bars)}
   <path d="{area_path}" fill="url(#areaGrad)"/>
-  <path d="{line_path}" stroke="url(#lineGrad)" stroke-width="2.2" fill="none" filter="url(#pulseGlow)" class="drawTrace"/>
+  <path d="{line_path}" stroke="url(#lineGrad)" stroke-width="2" fill="none" class="drawTrace"/>
 
-  <!-- Peak Highlight -->
-  <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="#DBC481" class="peakPing"/>
-  <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="#DBC481" stroke="#0D1117" stroke-width="1.5"/>
+  <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="{GOLD_LIGHT}" class="peakPing"/>
+  <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="{GOLD_LIGHT}" stroke="#0D1117" stroke-width="1.5"/>
 
-  <text x="34" y="176" fill="#6E7681" font-size="10" class="mono">52 WEEKS AGO</text>
-  <text x="600" y="176" text-anchor="middle" fill="#C4A862" font-size="10" font-weight="600" class="mono">{escape(peak_label)}</text>
-  <text x="1166" y="176" text-anchor="end" fill="#6E7681" font-size="10" class="mono">TODAY ({escape(m['today'].isoformat())})</text>
+  <text x="34" y="176" fill="{TEXT_DIM}" font-size="10" class="mono">52 WEEKS AGO</text>
+  <text x="600" y="176" text-anchor="middle" fill="{GOLD}" font-size="10" font-weight="600" class="mono">{escape(peak_label)}</text>
+  <text x="1166" y="176" text-anchor="end" fill="{TEXT_DIM}" font-size="10" class="mono">TODAY ({escape(m['today'].isoformat())})</text>
 </svg>
 '''
 
@@ -552,12 +525,12 @@ def render_recent_activity_svg(m: dict) -> str:
         rows_svg.append(
             f'<g transform="translate({x}, {y})">'
             f'<rect x="0" y="0" width="568" height="56" rx="10" fill="#161B22" stroke="#30363D"/>'
-            f'<circle cx="18" cy="20" r="4.5" fill="{escape(item["color"])}"/>'
-            f'<text x="32" y="24" fill="#E6EDF3" font-size="13" font-weight="700" class="sans">{escape(item["name"])}</text>'
+            f'<circle cx="18" cy="20" r="3.5" fill="{GOLD}"/>'
+            f'<text x="30" y="24" fill="{TEXT_PRIMARY}" font-size="13" font-weight="700" class="sans">{escape(item["name"])}</text>'
             f'<rect x="470" y="10" width="84" height="18" rx="9" fill="#0D1117" stroke="#30363D"/>'
-            f'<text x="512" y="22.5" text-anchor="middle" fill="#D4BE7A" font-size="9.5" font-weight="600" class="mono">{escape(item["lang"])}</text>'
-            f'<text x="18" y="43" fill="#8B949E" font-size="11" class="mono">{escape(msg)}</text>'
-            f'<text x="554" y="43" text-anchor="end" fill="#6E7681" font-size="10" class="mono">{escape(item["date"])}</text>'
+            f'<text x="512" y="22.5" text-anchor="middle" fill="{GOLD_LIGHT}" font-size="9.5" font-weight="600" class="mono">{escape(item["lang"])}</text>'
+            f'<text x="18" y="43" fill="{TEXT_MUTED}" font-size="11" class="mono">{escape(msg)}</text>'
+            f'<text x="554" y="43" text-anchor="end" fill="{TEXT_DIM}" font-size="10" class="mono">{escape(item["date"])}</text>'
             f'</g>'
         )
 
@@ -565,23 +538,20 @@ def render_recent_activity_svg(m: dict) -> str:
   <defs>
     <linearGradient id="actBg" x1="0" y1="0" x2="1200" y2="196" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#13171E"/>
     </linearGradient>
   </defs>
   <style>
     .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; }}
     .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; }}
-    .liveDot {{ animation: liveBlink 2s ease-in-out infinite; }}
-    @keyframes liveBlink {{
-      0%, 100% {{ opacity: 0.35; }}
-      50% {{ opacity: 1; }}
-    }}
+    .liveDot {{ animation: liveBlink 2.4s ease-in-out infinite; }}
+    @keyframes liveBlink {{ 0%, 100% {{ opacity: 0.4; }} 50% {{ opacity: 1; }} }}
   </style>
 
   <rect x="1" y="1" width="1198" height="194" rx="12" fill="url(#actBg)" stroke="#30363D" stroke-width="1"/>
-  <circle cx="28" cy="28" r="3.5" fill="#C4A862" class="liveDot"/>
-  <text x="40" y="32" fill="#E6EDF3" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">RECENT PUBLIC SHIP LOG // LIVE FEED</text>
-  <text x="1174" y="32" text-anchor="end" fill="#6E7681" font-size="10" class="mono">LATEST COMMITS ACROSS PUBLIC REPOS</text>
+  <circle cx="28" cy="28" r="3" fill="{GOLD}" class="liveDot"/>
+  <text x="40" y="32" fill="{TEXT_PRIMARY}" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">RECENT PUBLIC SHIP LOG // LIVE FEED</text>
+  <text x="1174" y="32" text-anchor="end" fill="{TEXT_DIM}" font-size="10" class="mono">LATEST COMMITS ACROSS PUBLIC REPOS</text>
 
   {''.join(rows_svg)}
 </svg>
@@ -602,12 +572,11 @@ def main() -> int:
         f.write(render_recent_activity_svg(metrics))
 
     print(
-        f"Generated telemetry for {USERNAME}: "
+        f"Generated Champagne Gold telemetry for {USERNAME}: "
         f"total={metrics['total_contributions']}, "
         f"12m={metrics['year_contributions']}, "
         f"current_streak={metrics['current_streak']}, "
-        f"longest_streak={metrics['longest_streak']}, "
-        f"recent={len(metrics['recent_projects'])}"
+        f"longest_streak={metrics['longest_streak']}"
     )
     return 0
 
