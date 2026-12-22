@@ -1,0 +1,69 @@
+<svg width="1200" height="132" viewBox="0 0 1200 132" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Innovating at the edge of possibility">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#11161D"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="fTopLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6BE7B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D6BE7B" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D6BE7B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fTitle" x1="380" y1="45" x2="820" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F6FC"/>
+      <stop offset="50%" stop-color="#EAD79C"/>
+      <stop offset="100%" stop-color="#F0F6FC"/>
+    </linearGradient>
+    <linearGradient id="wFill1" x1="0" y1="88" x2="0" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6BE7B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="wFill2" x1="0" y1="94" x2="0" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAD79C" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="fGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 48) rotate(90) scale(65 360)">
+      <stop offset="0%" stop-color="#D6BE7B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="fClip">
+      <rect x="1" y="1" width="1198" height="130" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect x="1" y="1" width="1198" height="130" rx="12" fill="url(#fBg)"/>
+    <rect x="1" y="1" width="1198" height="130" fill="url(#fGlow)"/>
+    <rect x="1" y="1" width="1198" height="1.5" fill="url(#fTopLine)"/>
+
+    <!-- Clean Non-Occluded Text Zone (y <= 74, well above y >= 92 wave zone) -->
+    <text x="600" y="45" text-anchor="middle" fill="url(#fTitle)" font-size="19" font-weight="700" letter-spacing="0.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif">
+      Innovating at the edge of possibility ✨
+    </text>
+    <text x="600" y="70" text-anchor="middle" fill="#8B949E" font-size="12.5" font-weight="600" letter-spacing="1.8" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace">
+      SHRISH RAHUL HUKKERI  ·  SHRISH.WORK.GD
+    </text>
+
+    <!-- Bottom Wave Ribbon Zone (strictly y >= 92, never overlaps text) -->
+    <path fill="url(#wFill1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M 0 104 Q 300 92, 600 104 T 1200 100 L 1200 132 L 0 132 Z;
+                M 0 100 Q 300 114, 600 96 T 1200 106 L 1200 132 L 0 132 Z;
+                M 0 104 Q 300 92, 600 104 T 1200 100 L 1200 132 L 0 132 Z"/>
+    </path>
+    <path fill="none" stroke="#D6BE7B" stroke-width="1.4" stroke-opacity="0.55">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M 0 104 Q 300 92, 600 104 T 1200 100;
+                M 0 100 Q 300 114, 600 96 T 1200 106;
+                M 0 104 Q 300 92, 600 104 T 1200 100"/>
+    </path>
+    <path fill="url(#wFill2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M 0 112 Q 280 122, 580 108 T 1200 114 L 1200 132 L 0 132 Z;
+                M 0 114 Q 320 98, 620 116 T 1200 108 L 1200 132 L 0 132 Z;
+                M 0 112 Q 280 122, 580 108 T 1200 114 L 1200 132 L 0 132 Z"/>
+    </path>
+  </g>
+  <rect x="1" y="1" width="1198" height="130" rx="12" stroke="#30363D" stroke-width="1"/>
+</svg>

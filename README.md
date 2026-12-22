@@ -172,6 +172,6 @@
 
 <br /><br />
 
-<img src="./assets/wave-footer.svg" alt="Shrish Rahul Hukkeri Footer" width="100%" />
+<img src="./assets/footer-wave.svg" alt="Innovating at the edge of possibility" width="100%" />
 
 </div>
