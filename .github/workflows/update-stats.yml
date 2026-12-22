@@ -14,6 +14,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: false
+
 jobs:
   update-stats:
     runs-on: ubuntu-latest
@@ -39,6 +43,7 @@ jobs:
           git add assets/stats-streak.svg assets/top-languages.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh live telemetry SVGs"
+            git pull --rebase origin main
             git push
           else
             echo "No telemetry changes to commit."
