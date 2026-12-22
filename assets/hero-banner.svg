@@ -1,0 +1,182 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shrish Rahul Hukkeri — Hardware-to-Software Systems Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="55%" stop-color="#0A101D"/>
+      <stop offset="100%" stop-color="#07131E"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00F5A0"/>
+      <stop offset="55%" stop-color="#00D9F5"/>
+      <stop offset="85%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00D9F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="64" y1="115" x2="720" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="64" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5A0"/>
+      <stop offset="100%" stop-color="#00D9F5"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#00D9F5" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 165) rotate(90) scale(190 220)">
+      <stop offset="0%" stop-color="#00D9F5" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#00F5A0" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#00F5A0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientGlow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 80) rotate(90) scale(160 280)">
+      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00F5A0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#162235" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="336" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .pulse { animation: pulseAnim 2.4s ease-in-out infinite; }
+    .pulseSlow { animation: pulseAnim 4s ease-in-out infinite; }
+    .traceFlow { stroke-dasharray: 180 960; animation: traceMove 5.5s linear infinite; }
+    .traceFlow2 { stroke-dasharray: 120 1020; animation: traceMove2 7s linear infinite; }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    @keyframes traceMove {
+      0% { stroke-dashoffset: 1140; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes traceMove2 {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -1140; }
+    }
+  </style>
+
+  <!-- Main Card Frame -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="1196" height="336" rx="18" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="1196" height="336" fill="url(#gridPattern)"/>
+    <rect x="2" y="2" width="1196" height="336" fill="url(#ambientGlow1)"/>
+    <rect x="2" y="2" width="1196" height="336" fill="url(#ambientGlow2)"/>
+
+    <!-- Top Neon Hairline -->
+    <rect x="2" y="2" width="1196" height="2.5" fill="url(#neonLine)"/>
+
+    <!-- Subtle Corner Brackets -->
+    <path d="M 24 44 L 24 24 L 44 24" stroke="#00F5A0" stroke-width="1.8" opacity="0.65"/>
+    <path d="M 1156 24 L 1176 24 L 1176 44" stroke="#00D9F5" stroke-width="1.8" opacity="0.65"/>
+    <path d="M 24 296 L 24 316 L 44 316" stroke="#00D9F5" stroke-width="1.8" opacity="0.45"/>
+    <path d="M 1156 316 L 1176 316 L 1176 296" stroke="#00F5A0" stroke-width="1.8" opacity="0.45"/>
+
+    <!-- Top Telemetry Status Bar -->
+    <g transform="translate(64, 48)">
+      <rect x="0" y="-14" width="280" height="24" rx="12" fill="#0D192B" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="15" cy="-2" r="4" fill="#00F5A0" filter="url(#glow)" class="pulse"/>
+      <text x="27" y="2" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1.1" class="mono">SYS.ONLINE // BENGALURU, IN</text>
+
+      <rect x="292" y="-14" width="188" height="24" rx="12" fill="#0D192B" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="307" y="2" fill="#00D9F5" font-size="11.5" font-weight="600" letter-spacing="0.9" class="mono">RNSIT CSE '27 · 9.07</text>
+
+      <rect x="492" y="-14" width="188" height="24" rx="12" fill="#0D192B" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="507" y="2" fill="#00F5A0" font-size="11.5" font-weight="600" letter-spacing="0.9" class="mono">2× IEEE · SIH WINNER</text>
+    </g>
+
+    <!-- Primary Title & Tagline -->
+    <text x="64" y="128" fill="url(#titleGrad)" font-size="48" font-weight="800" letter-spacing="-0.8" class="sans">Shrish Rahul Hukkeri</text>
+    <rect x="64" y="144" width="240" height="3.5" rx="2" fill="url(#accentBar)" filter="url(#glow)"/>
+
+    <text x="64" y="182" fill="#E2E8F0" font-size="20" font-weight="600" letter-spacing="0.2" class="sans">
+      AI, Edge IoT &amp; UAV Systems Engineer  ·  Full-Stack Builder
+    </text>
+
+    <text x="64" y="213" fill="#94A3B8" font-size="14" font-weight="400" letter-spacing="0.3" class="mono">
+      1st CSE Research Assistant @ RNSIT  |  UAV Head @ Zepco &amp; CDDT  |  Tech Head @ Antariksh
+    </text>
+
+    <!-- Domain Pill Strip -->
+    <g transform="translate(64, 240)">
+      <rect x="0" y="0" width="142" height="26" rx="6" fill="#071B1E" stroke="#00F5A0" stroke-opacity="0.45"/>
+      <text x="14" y="17" fill="#00F5A0" font-size="11.5" font-weight="600" class="mono">AI / CV &amp; LLMs</text>
+
+      <rect x="154" y="0" width="152" height="26" rx="6" fill="#081829" stroke="#00D9F5" stroke-opacity="0.45"/>
+      <text x="168" y="17" fill="#00D9F5" font-size="11.5" font-weight="600" class="mono">ESP32 · LoRa · IoT</text>
+
+      <rect x="318" y="0" width="148" height="26" rx="6" fill="#081829" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="332" y="17" fill="#7DD3FC" font-size="11.5" font-weight="600" class="mono">UAV · SLAM · ROS</text>
+
+      <rect x="478" y="0" width="174" height="26" rx="6" fill="#0D172A" stroke="#64748B" stroke-opacity="0.5"/>
+      <text x="492" y="17" fill="#CBD5E1" font-size="11.5" font-weight="600" class="mono">TypeScript · Python</text>
+    </g>
+
+    <!-- Right-Side Animated Cyber-Physical Radar & UAV Telemetry HUD -->
+    <g transform="translate(985, 165)">
+      <!-- Outer Coordinate Rings -->
+      <circle cx="0" cy="0" r="118" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <circle cx="0" cy="0" r="88" stroke="#0F2942" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="56" stroke="#164E63" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <circle cx="0" cy="0" r="24" stroke="#00F5A0" stroke-opacity="0.4" stroke-width="1.2"/>
+
+      <!-- Crosshairs -->
+      <line x1="-128" y1="0" x2="128" y2="0" stroke="#1E293B" stroke-width="1"/>
+      <line x1="0" y1="-128" x2="0" y2="128" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Rotating Radar Sweep Wedge -->
+      <g>
+        <path d="M 0 0 L 0 -114 A 114 114 0 0 1 98 -57 Z" fill="url(#sweepGrad)"/>
+        <line x1="0" y1="0" x2="0" y2="-114" stroke="#00F5A0" stroke-width="1.6" filter="url(#glow)"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Counter-Rotating Outer Arc -->
+      <g>
+        <path d="M -104 0 A 104 104 0 0 1 0 -104" stroke="#00D9F5" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+        <path d="M 104 0 A 104 104 0 0 1 0 104" stroke="#00F5A0" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="14s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Center Drone / Telemetry Node Icon -->
+      <g stroke="#E2E8F0" stroke-width="1.6" fill="none">
+        <line x1="-11" y1="-11" x2="11" y2="11"/>
+        <line x1="11" y1="-11" x2="-11" y2="11"/>
+        <circle cx="-13" cy="-13" r="4.5" stroke="#00F5A0"/>
+        <circle cx="13" cy="-13" r="4.5" stroke="#00D9F5"/>
+        <circle cx="-13" cy="13" r="4.5" stroke="#00D9F5"/>
+        <circle cx="13" cy="13" r="4.5" stroke="#00F5A0"/>
+        <circle cx="0" cy="0" r="4" fill="#00F5A0" stroke="none"/>
+      </g>
+
+      <!-- Telemetry Target Blips -->
+      <circle cx="62" cy="-42" r="3.5" fill="#00F5A0" filter="url(#glow)" class="pulse"/>
+      <circle cx="-54" cy="48" r="3" fill="#00D9F5" filter="url(#glow)" class="pulseSlow"/>
+      <circle cx="40" cy="64" r="2.8" fill="#38BDF8" class="pulse"/>
+
+      <text x="-48" y="136" fill="#64748B" font-size="10" letter-spacing="1.2" class="mono">TELEMETRY // LIVE</text>
+    </g>
+
+    <!-- Bottom Animated Signal Waveform -->
+    <path d="M 2 308 Q 140 286, 260 308 T 520 308 T 780 304 T 1040 310 T 1198 302" stroke="#0F2942" stroke-width="1.5" fill="none"/>
+    <path d="M 2 308 Q 140 286, 260 308 T 520 308 T 780 304 T 1040 310 T 1198 302" stroke="#00F5A0" stroke-width="2" fill="none" filter="url(#glow)" class="traceFlow"/>
+    <path d="M 2 316 Q 180 328, 340 310 T 680 314 T 980 306 T 1198 316" stroke="#00D9F5" stroke-width="1.5" fill="none" opacity="0.85" class="traceFlow2"/>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="2" y="2" width="1196" height="336" rx="18" stroke="#1E293B" stroke-width="1.5"/>
+</svg>

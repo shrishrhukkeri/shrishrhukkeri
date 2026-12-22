@@ -1,0 +1,24 @@
+<svg width="1200" height="24" viewBox="0 0 1200 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00F5A0" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00D9F5" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#00F5A0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00D9F5" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dotGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <line x1="20" y1="12" x2="1180" y2="12" stroke="url(#divGrad)" stroke-width="1.5"/>
+  <rect x="594" y="8" width="12" height="8" rx="4" fill="#06090F" stroke="#00D9F5" stroke-width="1.4"/>
+  <circle cx="0" cy="12" r="3" fill="#00F5A0" filter="url(#dotGlow)">
+    <animate attributeName="cx" values="40;1160;40" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
