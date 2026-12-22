@@ -5,17 +5,17 @@
       <stop offset="100%" stop-color="#131922"/>
     </linearGradient>
     <linearGradient id="areaGrad" x1="0" y1="60" x2="0" y2="155" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.28"/>
-      <stop offset="65%" stop-color="#58A6FF" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="#DBC481" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#EAE4D3" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="lineGrad" x1="34" y1="0" x2="1166" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#58A6FF"/>
-      <stop offset="50%" stop-color="#00F5A0"/>
-      <stop offset="100%" stop-color="#58A6FF"/>
+      <stop offset="0%" stop-color="#EAE4D3"/>
+      <stop offset="50%" stop-color="#DBC481"/>
+      <stop offset="100%" stop-color="#EAE4D3"/>
     </linearGradient>
     <filter id="pulseGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -38,7 +38,7 @@
 
   <rect x="1" y="1" width="1198" height="193" rx="12" fill="url(#pulseBg)" stroke="#30363D" stroke-width="1"/>
 
-  <circle cx="28" cy="28" r="3.5" fill="#00F5A0"/>
+  <circle cx="28" cy="28" r="3.5" fill="#DBC481"/>
   <text x="40" y="32" fill="#E6EDF3" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">52-WEEK CONTRIBUTION VELOCITY</text>
 
   <rect x="760" y="15" width="412" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
@@ -54,10 +54,10 @@
   <path d="M 34.0 152.0 Q 34.0 152.0, 45.1 127.4 Q 56.2 102.8, 67.3 127.4 Q 78.4 152.0, 89.5 152.0 Q 100.6 152.0, 111.7 152.0 Q 122.8 152.0, 133.9 152.0 Q 145.0 152.0, 156.1 152.0 Q 167.2 152.0, 178.3 152.0 Q 189.4 152.0, 200.5 152.0 Q 211.6 152.0, 222.7 152.0 Q 233.8 152.0, 244.9 152.0 Q 256.0 152.0, 267.1 152.0 Q 278.2 152.0, 289.3 143.8 Q 300.4 135.6, 311.5 138.3 Q 322.5 141.1, 333.6 116.5 Q 344.7 91.9, 355.8 121.9 Q 366.9 152.0, 378.0 143.8 Q 389.1 135.6, 400.2 130.1 Q 411.3 124.7, 422.4 138.3 Q 433.5 152.0, 444.6 127.4 Q 455.7 102.8, 466.8 119.2 Q 477.9 135.6, 489.0 143.8 Q 500.1 152.0, 511.2 152.0 Q 522.3 152.0, 533.4 152.0 Q 544.5 152.0, 555.6 130.1 Q 566.7 108.3, 577.8 121.9 Q 588.9 135.6, 600.0 132.9 Q 611.1 130.1, 622.2 141.1 Q 633.3 152.0, 644.4 111.0 Q 655.5 70.0, 666.6 105.5 Q 677.7 141.1, 688.8 113.7 Q 699.9 86.4, 711.0 80.9 Q 722.1 75.5, 733.2 113.7 Q 744.3 152.0, 755.4 149.3 Q 766.5 146.5, 777.6 141.1 Q 788.7 135.6, 799.8 127.4 Q 810.9 119.2, 822.0 130.1 Q 833.1 141.1, 844.2 146.5 Q 855.3 152.0, 866.4 152.0 Q 877.5 152.0, 888.5 149.3 Q 899.6 146.5, 910.7 146.5 Q 921.8 146.5, 932.9 138.3 Q 944.0 130.1, 955.1 141.1 Q 966.2 152.0, 977.3 143.8 Q 988.4 135.6, 999.5 141.1 Q 1010.6 146.5, 1021.7 149.3 Q 1032.8 152.0, 1043.9 146.5 Q 1055.0 141.1, 1066.1 141.1 Q 1077.2 141.1, 1088.3 141.1 Q 1099.4 141.1, 1110.5 146.5 Q 1121.6 152.0, 1132.7 152.0 Q 1143.8 152.0, 1154.9 146.5 T 1166.0 141.1" stroke="url(#lineGrad)" stroke-width="2.2" fill="none" filter="url(#pulseGlow)" class="drawTrace"/>
 
   <!-- Peak Highlight -->
-  <circle cx="655.5" cy="70.0" r="4" fill="#00F5A0" class="peakPing"/>
-  <circle cx="655.5" cy="70.0" r="4" fill="#00F5A0" stroke="#0D1117" stroke-width="1.5"/>
+  <circle cx="655.5" cy="70.0" r="4" fill="#DBC481" class="peakPing"/>
+  <circle cx="655.5" cy="70.0" r="4" fill="#DBC481" stroke="#0D1117" stroke-width="1.5"/>
 
   <text x="34" y="176" fill="#6E7681" font-size="10" class="mono">52 WEEKS AGO</text>
-  <text x="600" y="176" text-anchor="middle" fill="#3FB950" font-size="10" font-weight="600" class="mono">PEAK: 15 (2026-07)</text>
+  <text x="600" y="176" text-anchor="middle" fill="#C4A862" font-size="10" font-weight="600" class="mono">PEAK: 15 (2026-07)</text>
   <text x="1166" y="176" text-anchor="end" fill="#6E7681" font-size="10" class="mono">TODAY (2026-12-22)</text>
 </svg>

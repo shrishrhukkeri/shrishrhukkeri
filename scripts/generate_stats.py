@@ -184,7 +184,7 @@ def fetch_profile_metrics(username: str) -> dict:
     for repo in repos:
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
-            color = edge["node"]["color"] or "#58A6FF"
+            color = edge["node"]["color"] or "#EAE4D3"
             lang_sizes[name] = lang_sizes.get(name, 0) + edge["size"]
             lang_colors[name] = color
 
@@ -201,7 +201,7 @@ def fetch_profile_metrics(username: str) -> dict:
                 {
                     "name": repo["name"],
                     "lang": pl.get("name") or "Code",
-                    "color": pl.get("color") or "#58A6FF",
+                    "color": pl.get("color") or "#EAE4D3",
                     "message": msg,
                     "date": pushed_dt.strftime("%b %d, %Y"),
                 }
@@ -262,17 +262,17 @@ def render_streak_svg(m: dict) -> str:
       <stop offset="100%" stop-color="#131922"/>
     </linearGradient>
     <linearGradient id="topAccent" x1="0" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3FB950" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#00F5A0"/>
-      <stop offset="70%" stop-color="#58A6FF"/>
-      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C4A862" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#DBC481"/>
+      <stop offset="70%" stop-color="#EAE4D3"/>
+      <stop offset="100%" stop-color="#EAE4D3" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ringGrad" x1="0" y1="-44" x2="0" y2="44" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F5A0"/>
-      <stop offset="100%" stop-color="#58A6FF"/>
+      <stop offset="0%" stop-color="#DBC481"/>
+      <stop offset="100%" stop-color="#EAE4D3"/>
     </linearGradient>
     <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -290,9 +290,9 @@ def render_streak_svg(m: dict) -> str:
   </style>
 
   <rect x="1" y="1" width="578" height="213" rx="12" fill="url(#cardBg)" stroke="#30363D" stroke-width="1"/>
-  <rect x="1" y="1" width="578" height="2" rx="1" fill="url(#topAccent)" opacity="0.85"/>
+  <rect x="1" y="1" width="578" height="2" rx="1" fill="url(#topAccent)" opacity="0.7"/>
 
-  <circle cx="22" cy="21" r="3" fill="#3FB950"/>
+  <circle cx="22" cy="21" r="3" fill="#C4A862"/>
   <text x="32" y="25" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">CONTRIBUTION TELEMETRY // @{escape(USERNAME)}</text>
 
   <line x1="193" y1="48" x2="193" y2="188" stroke="#21262D" stroke-width="1"/>
@@ -300,11 +300,11 @@ def render_streak_svg(m: dict) -> str:
 
   <!-- Total Contributions -->
   <g transform="translate(97, 0)">
-    <text x="0" y="96" text-anchor="middle" fill="#00F5A0" font-size="34" font-weight="800" class="sans">{total_str}</text>
+    <text x="0" y="96" text-anchor="middle" fill="#DBC481" font-size="34" font-weight="800" class="sans">{total_str}</text>
     <text x="0" y="126" text-anchor="middle" fill="#E6EDF3" font-size="12.5" font-weight="600" class="sans">Total Contributions</text>
     <text x="0" y="148" text-anchor="middle" fill="#8B949E" font-size="10.5" class="mono">{created_label} - Present</text>
     <rect x="-66" y="164" width="132" height="20" rx="10" fill="#161B22" stroke="#30363D"/>
-    <text x="0" y="177.5" text-anchor="middle" fill="#79C0FF" font-size="9.5" font-weight="600" class="mono">{escape(repo_line)}</text>
+    <text x="0" y="177.5" text-anchor="middle" fill="#D4BE7A" font-size="9.5" font-weight="600" class="mono">{escape(repo_line)}</text>
   </g>
 
   <!-- Current Streak Ring -->
@@ -313,20 +313,20 @@ def render_streak_svg(m: dict) -> str:
     <circle cx="0" cy="0" r="40" stroke="url(#ringGrad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="232 252" transform="rotate(-74)" filter="url(#neonGlow)"/>
     <g transform="translate(0, -40)" class="flame">
       <circle cx="0" cy="0" r="10" fill="#0D1117"/>
-      <path d="M 0 -8 C 4 -3, 5.5 0.5, 4 4 C 3 6.5, 1.5 7.5, 0 7.5 C -2 7.5, -4 6, -4.5 3.5 C -5 1, -3 -2, -2 -3.5 C -1.5 -1.5, -0.5 -1, 0 -8 Z" fill="#00F5A0" filter="url(#neonGlow)"/>
+      <path d="M 0 -8 C 4 -3, 5.5 0.5, 4 4 C 3 6.5, 1.5 7.5, 0 7.5 C -2 7.5, -4 6, -4.5 3.5 C -5 1, -3 -2, -2 -3.5 C -1.5 -1.5, -0.5 -1, 0 -8 Z" fill="#DBC481" filter="url(#neonGlow)"/>
     </g>
-    <text x="0" y="10" text-anchor="middle" fill="#58A6FF" font-size="28" font-weight="800" class="sans">{cur_str}</text>
+    <text x="0" y="10" text-anchor="middle" fill="#EAE4D3" font-size="28" font-weight="800" class="sans">{cur_str}</text>
   </g>
-  <text x="290" y="160" text-anchor="middle" fill="#58A6FF" font-size="13" font-weight="700" class="sans">Current Streak</text>
+  <text x="290" y="160" text-anchor="middle" fill="#EAE4D3" font-size="13" font-weight="700" class="sans">Current Streak</text>
   <text x="290" y="180" text-anchor="middle" fill="#8B949E" font-size="10.5" class="mono">{escape(cur_range)}</text>
 
   <!-- Longest Streak -->
   <g transform="translate(483, 0)">
-    <text x="0" y="96" text-anchor="middle" fill="#00F5A0" font-size="34" font-weight="800" class="sans">{long_str}</text>
+    <text x="0" y="96" text-anchor="middle" fill="#DBC481" font-size="34" font-weight="800" class="sans">{long_str}</text>
     <text x="0" y="126" text-anchor="middle" fill="#E6EDF3" font-size="12.5" font-weight="600" class="sans">Longest Streak</text>
     <text x="0" y="148" text-anchor="middle" fill="#8B949E" font-size="10" class="mono">{escape(long_range)}</text>
     <rect x="-56" y="164" width="112" height="20" rx="10" fill="#161B22" stroke="#30363D"/>
-    <text x="0" y="177.5" text-anchor="middle" fill="#3FB950" font-size="9.5" font-weight="600" class="mono">AUTO-SYNCED</text>
+    <text x="0" y="177.5" text-anchor="middle" fill="#C4A862" font-size="9.5" font-weight="600" class="mono">AUTO-SYNCED</text>
   </g>
 </svg>
 '''
@@ -348,14 +348,14 @@ def render_languages_svg(m: dict) -> str:
         w = (sz / shown_bytes) * bar_w
         if idx == len(top) - 1:
             w = max(0.0, (bar_x + bar_w) - cur_x)
-        col = colors.get(lang, "#58A6FF")
+        col = colors.get(lang, "#EAE4D3")
         segments.append(f'<rect x="{cur_x:.2f}" y="58" width="{w:.2f}" height="10" fill="{escape(col)}"/>')
         cur_x += w
 
     legend_items = []
     for idx, (lang, sz) in enumerate(top):
         pct = (sz / total_bytes) * 100
-        col = colors.get(lang, "#58A6FF")
+        col = colors.get(lang, "#EAE4D3")
         col_idx = idx % 2
         row_idx = idx // 2
         lx = 28 + col_idx * 270
@@ -378,10 +378,10 @@ def render_languages_svg(m: dict) -> str:
       <stop offset="100%" stop-color="#131922"/>
     </linearGradient>
     <linearGradient id="topAccent2" x1="0" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#58A6FF"/>
-      <stop offset="70%" stop-color="#00F5A0"/>
-      <stop offset="100%" stop-color="#00F5A0" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#EAE4D3" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#EAE4D3"/>
+      <stop offset="70%" stop-color="#DBC481"/>
+      <stop offset="100%" stop-color="#DBC481" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="barClip">
       <rect x="26" y="58" width="528" height="10" rx="5"/>
@@ -403,11 +403,11 @@ def render_languages_svg(m: dict) -> str:
   </style>
 
   <rect x="1" y="1" width="578" height="213" rx="12" fill="url(#langBg)" stroke="#30363D" stroke-width="1"/>
-  <rect x="1" y="1" width="578" height="2" rx="1" fill="url(#topAccent2)" opacity="0.85"/>
+  <rect x="1" y="1" width="578" height="2" rx="1" fill="url(#topAccent2)" opacity="0.7"/>
 
-  <circle cx="26" cy="24" r="3" fill="#58A6FF" class="dotPulse"/>
+  <circle cx="26" cy="24" r="3" fill="#EAE4D3" class="dotPulse"/>
   <text x="36" y="28" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">CODEBASE TELEMETRY // PUBLIC LANGUAGES</text>
-  <text x="554" y="28" text-anchor="end" fill="#3FB950" font-size="10" font-weight="600" class="mono">{escape(vol_str)} INDEXED</text>
+  <text x="554" y="28" text-anchor="end" fill="#C4A862" font-size="10" font-weight="600" class="mono">{escape(vol_str)} INDEXED</text>
 
   <rect x="26" y="58" width="528" height="10" rx="5" fill="#161B22"/>
   <g clip-path="url(#barClip)">
@@ -466,7 +466,7 @@ def render_activity_pulse_svg(m: dict) -> str:
     for x, y, val, _ in pts:
         h = max(2.0, chart_bottom - y)
         opacity = "0.22" if val > 0 else "0.06"
-        bars.append(f'<rect x="{x - 2.5:.1f}" y="{chart_bottom - h:.1f}" width="5" height="{h:.1f}" rx="2" fill="#3FB950" opacity="{opacity}"/>')
+        bars.append(f'<rect x="{x - 2.5:.1f}" y="{chart_bottom - h:.1f}" width="5" height="{h:.1f}" rx="2" fill="#C4A862" opacity="{opacity}"/>')
 
     stats_pill = (
         f"12M: {m['year_contributions']} contribs  ·  "
@@ -481,17 +481,17 @@ def render_activity_pulse_svg(m: dict) -> str:
       <stop offset="100%" stop-color="#131922"/>
     </linearGradient>
     <linearGradient id="areaGrad" x1="0" y1="60" x2="0" y2="155" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.28"/>
-      <stop offset="65%" stop-color="#58A6FF" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="#DBC481" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#EAE4D3" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="lineGrad" x1="34" y1="0" x2="1166" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#58A6FF"/>
-      <stop offset="50%" stop-color="#00F5A0"/>
-      <stop offset="100%" stop-color="#58A6FF"/>
+      <stop offset="0%" stop-color="#EAE4D3"/>
+      <stop offset="50%" stop-color="#DBC481"/>
+      <stop offset="100%" stop-color="#EAE4D3"/>
     </linearGradient>
     <filter id="pulseGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -514,7 +514,7 @@ def render_activity_pulse_svg(m: dict) -> str:
 
   <rect x="1" y="1" width="1198" height="193" rx="12" fill="url(#pulseBg)" stroke="#30363D" stroke-width="1"/>
 
-  <circle cx="28" cy="28" r="3.5" fill="#00F5A0"/>
+  <circle cx="28" cy="28" r="3.5" fill="#DBC481"/>
   <text x="40" y="32" fill="#E6EDF3" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">52-WEEK CONTRIBUTION VELOCITY</text>
 
   <rect x="760" y="15" width="412" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
@@ -530,11 +530,11 @@ def render_activity_pulse_svg(m: dict) -> str:
   <path d="{line_path}" stroke="url(#lineGrad)" stroke-width="2.2" fill="none" filter="url(#pulseGlow)" class="drawTrace"/>
 
   <!-- Peak Highlight -->
-  <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="#00F5A0" class="peakPing"/>
-  <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="#00F5A0" stroke="#0D1117" stroke-width="1.5"/>
+  <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="#DBC481" class="peakPing"/>
+  <circle cx="{peak_pt[0]:.1f}" cy="{peak_pt[1]:.1f}" r="4" fill="#DBC481" stroke="#0D1117" stroke-width="1.5"/>
 
   <text x="34" y="176" fill="#6E7681" font-size="10" class="mono">52 WEEKS AGO</text>
-  <text x="600" y="176" text-anchor="middle" fill="#3FB950" font-size="10" font-weight="600" class="mono">{escape(peak_label)}</text>
+  <text x="600" y="176" text-anchor="middle" fill="#C4A862" font-size="10" font-weight="600" class="mono">{escape(peak_label)}</text>
   <text x="1166" y="176" text-anchor="end" fill="#6E7681" font-size="10" class="mono">TODAY ({escape(m['today'].isoformat())})</text>
 </svg>
 '''
@@ -555,7 +555,7 @@ def render_recent_activity_svg(m: dict) -> str:
             f'<circle cx="18" cy="20" r="4.5" fill="{escape(item["color"])}"/>'
             f'<text x="32" y="24" fill="#E6EDF3" font-size="13" font-weight="700" class="sans">{escape(item["name"])}</text>'
             f'<rect x="470" y="10" width="84" height="18" rx="9" fill="#0D1117" stroke="#30363D"/>'
-            f'<text x="512" y="22.5" text-anchor="middle" fill="#79C0FF" font-size="9.5" font-weight="600" class="mono">{escape(item["lang"])}</text>'
+            f'<text x="512" y="22.5" text-anchor="middle" fill="#D4BE7A" font-size="9.5" font-weight="600" class="mono">{escape(item["lang"])}</text>'
             f'<text x="18" y="43" fill="#8B949E" font-size="11" class="mono">{escape(msg)}</text>'
             f'<text x="554" y="43" text-anchor="end" fill="#6E7681" font-size="10" class="mono">{escape(item["date"])}</text>'
             f'</g>'
@@ -579,7 +579,7 @@ def render_recent_activity_svg(m: dict) -> str:
   </style>
 
   <rect x="1" y="1" width="1198" height="194" rx="12" fill="url(#actBg)" stroke="#30363D" stroke-width="1"/>
-  <circle cx="28" cy="28" r="3.5" fill="#3FB950" class="liveDot"/>
+  <circle cx="28" cy="28" r="3.5" fill="#C4A862" class="liveDot"/>
   <text x="40" y="32" fill="#E6EDF3" font-size="11.5" font-weight="700" letter-spacing="0.9" class="mono">RECENT PUBLIC SHIP LOG // LIVE FEED</text>
   <text x="1174" y="32" text-anchor="end" fill="#6E7681" font-size="10" class="mono">LATEST COMMITS ACROSS PUBLIC REPOS</text>
 

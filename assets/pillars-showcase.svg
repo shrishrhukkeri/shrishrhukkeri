@@ -5,7 +5,7 @@
       <stop offset="100%" stop-color="#131922"/>
     </linearGradient>
     <filter id="pGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feGaussianBlur stdDeviation="1.1" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -32,7 +32,7 @@
   <!-- PILLAR 1: AI / COMPUTER VISION / LLMs -->
   <g transform="translate(0, 0)">
     <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#30363D" stroke-width="1.5"/>
-    <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#00F5A0" opacity="0.8"/>
+    <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#DBC481" opacity="0.8"/>
 
     <!-- Animated Vision Scanner + Neural Nodes -->
     <g transform="translate(18, 22)">
@@ -43,36 +43,36 @@
       <line x1="42" y1="82" x2="108" y2="57" stroke="#30363D" stroke-width="1.2"/>
       <line x1="42" y1="82" x2="108" y2="90" stroke="#30363D" stroke-width="1.2"/>
       <line x1="108" y1="24" x2="176" y2="57" stroke="#30363D" stroke-width="1.2"/>
-      <line x1="108" y1="57" x2="176" y2="57" stroke="#00F5A0" stroke-opacity="0.4" stroke-width="1.5"/>
+      <line x1="108" y1="57" x2="176" y2="57" stroke="#DBC481" stroke-opacity="0.4" stroke-width="1.5"/>
       <line x1="108" y1="90" x2="176" y2="57" stroke="#30363D" stroke-width="1.2"/>
 
-      <circle cx="42" cy="32" r="6" fill="#0A192F" stroke="#00F5A0" stroke-width="1.6" class="pulse"/>
-      <circle cx="42" cy="82" r="6" fill="#0A192F" stroke="#00D9F5" stroke-width="1.6" class="pulseDelay"/>
-      <circle cx="108" cy="24" r="6" fill="#0A192F" stroke="#00D9F5" stroke-width="1.6"/>
-      <circle cx="108" cy="57" r="7" fill="#071B1E" stroke="#00F5A0" stroke-width="1.8" filter="url(#pGlow)"/>
-      <circle cx="108" cy="90" r="6" fill="#0A192F" stroke="#00D9F5" stroke-width="1.6"/>
-      <circle cx="176" cy="57" r="8" fill="#071B1E" stroke="#00F5A0" stroke-width="2" filter="url(#pGlow)"/>
+      <circle cx="42" cy="32" r="6" fill="#161B22" stroke="#DBC481" stroke-width="1.6" class="pulse"/>
+      <circle cx="42" cy="82" r="6" fill="#161B22" stroke="#EAE4D3" stroke-width="1.6" class="pulseDelay"/>
+      <circle cx="108" cy="24" r="6" fill="#161B22" stroke="#EAE4D3" stroke-width="1.6"/>
+      <circle cx="108" cy="57" r="7" fill="#161B22" stroke="#DBC481" stroke-width="1.8" filter="url(#pGlow)"/>
+      <circle cx="108" cy="90" r="6" fill="#161B22" stroke="#EAE4D3" stroke-width="1.6"/>
+      <circle cx="176" cy="57" r="8" fill="#161B22" stroke="#DBC481" stroke-width="2" filter="url(#pGlow)"/>
 
       <!-- Travelling Signal -->
-      <circle r="3" fill="#00F5A0" filter="url(#pGlow)">
+      <circle r="3" fill="#DBC481" filter="url(#pGlow)">
         <animateMotion dur="2s" repeatCount="indefinite" path="M 42 32 L 108 57 L 176 57"/>
       </circle>
-      <circle r="2.8" fill="#00D9F5" filter="url(#pGlow)">
+      <circle r="2.8" fill="#EAE4D3" filter="url(#pGlow)">
         <animateMotion dur="2.4s" repeatCount="indefinite" path="M 42 82 L 108 90 L 176 57"/>
       </circle>
 
       <!-- YOLO Detection Reticle -->
       <g transform="translate(194, 24)">
-        <path d="M 0 10 L 0 0 L 10 0 M 30 0 L 40 0 L 40 10 M 0 56 L 0 66 L 10 66 M 30 66 L 40 66 L 40 56" stroke="#00F5A0" stroke-width="1.8"/>
-        <line x1="2" y1="10" x2="38" y2="10" stroke="#00D9F5" stroke-width="1.5" opacity="0.8">
+        <path d="M 0 10 L 0 0 L 10 0 M 30 0 L 40 0 L 40 10 M 0 56 L 0 66 L 10 66 M 30 66 L 40 66 L 40 56" stroke="#DBC481" stroke-width="1.8"/>
+        <line x1="2" y1="10" x2="38" y2="10" stroke="#EAE4D3" stroke-width="1.5" opacity="0.8">
           <animate attributeName="y1" values="8;58;8" dur="2.6s" repeatCount="indefinite"/>
           <animate attributeName="y2" values="8;58;8" dur="2.6s" repeatCount="indefinite"/>
         </line>
-        <text x="20" y="37" text-anchor="middle" fill="#00F5A0" font-size="9" font-weight="700" class="mono">0.94</text>
+        <text x="20" y="37" text-anchor="middle" fill="#DBC481" font-size="9" font-weight="700" class="mono">0.94</text>
       </g>
     </g>
 
-    <text x="20" y="166" fill="#00F5A0" font-size="11" font-weight="700" letter-spacing="1" class="mono">01 // AI &amp; EDGE CV</text>
+    <text x="20" y="166" fill="#DBC481" font-size="11" font-weight="700" letter-spacing="1" class="mono">01 // AI &amp; EDGE CV</text>
     <text x="20" y="190" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">Vision, ML &amp; Local LLMs</text>
     <text x="20" y="212" fill="#8B949E" font-size="11.5" class="sans">PyTorch · YOLO · OpenCV · RAG</text>
     <text x="20" y="232" fill="#6E7681" font-size="10.5" class="mono">&gt;90% real-time edge inference</text>
@@ -81,13 +81,13 @@
   <!-- PILLAR 2: EDGE IOT & EMBEDDED TELEMETRY -->
   <g transform="translate(304, 0)">
     <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#30363D" stroke-width="1.5"/>
-    <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#00D9F5" opacity="0.8"/>
+    <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#EAE4D3" opacity="0.8"/>
 
     <g transform="translate(18, 22)">
       <rect x="0" y="0" width="248" height="114" rx="10" fill="#0D1117" stroke="#21262D"/>
       <!-- ESP32 / LoRa MCU Chip -->
-      <rect x="24" y="36" width="44" height="44" rx="6" fill="#0A192F" stroke="#00D9F5" stroke-width="1.6"/>
-      <text x="46" y="62" text-anchor="middle" fill="#00D9F5" font-size="10" font-weight="700" class="mono">ESP32</text>
+      <rect x="24" y="36" width="44" height="44" rx="6" fill="#161B22" stroke="#EAE4D3" stroke-width="1.6"/>
+      <text x="46" y="62" text-anchor="middle" fill="#EAE4D3" font-size="10" font-weight="700" class="mono">ESP32</text>
       <!-- Pins -->
       <line x1="16" y1="45" x2="24" y2="45" stroke="#6E7681" stroke-width="2"/>
       <line x1="16" y1="58" x2="24" y2="58" stroke="#6E7681" stroke-width="2"/>
@@ -97,23 +97,23 @@
       <line x1="68" y1="71" x2="76" y2="71" stroke="#6E7681" stroke-width="2"/>
 
       <!-- LoRa Radiating Signal Arcs -->
-      <path d="M 86 44 A 18 18 0 0 1 86 72" stroke="#00F5A0" stroke-width="1.8" fill="none">
+      <path d="M 86 44 A 18 18 0 0 1 86 72" stroke="#DBC481" stroke-width="1.8" fill="none">
         <animate attributeName="opacity" values="0.15;1;0.15" dur="1.8s" begin="0s" repeatCount="indefinite"/>
       </path>
-      <path d="M 96 36 A 28 28 0 0 1 96 80" stroke="#00D9F5" stroke-width="1.8" fill="none">
+      <path d="M 96 36 A 28 28 0 0 1 96 80" stroke="#EAE4D3" stroke-width="1.8" fill="none">
         <animate attributeName="opacity" values="0.15;1;0.15" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
       </path>
-      <path d="M 106 28 A 38 38 0 0 1 106 88" stroke="#38BDF8" stroke-width="1.8" fill="none">
+      <path d="M 106 28 A 38 38 0 0 1 106 88" stroke="#B8A88A" stroke-width="1.8" fill="none">
         <animate attributeName="opacity" values="0.15;1;0.15" dur="1.8s" begin="0.8s" repeatCount="indefinite"/>
       </path>
 
       <!-- Live Telemetry Heartbeat / DDoS Spike Monitor -->
       <path d="M 122 72 L 140 72 L 148 44 L 156 84 L 164 52 L 172 72 L 194 72 L 202 26 L 210 90 L 218 58 L 236 58"
-            stroke="#00F5A0" stroke-width="2" fill="none" filter="url(#pGlow)" class="ecg"/>
+            stroke="#DBC481" stroke-width="2" fill="none" filter="url(#pGlow)" class="ecg"/>
       <text x="180" y="20" text-anchor="middle" fill="#6E7681" font-size="9" class="mono">MQTT // RSSI TELEMETRY</text>
     </g>
 
-    <text x="20" y="166" fill="#00D9F5" font-size="11" font-weight="700" letter-spacing="1" class="mono">02 // IOT &amp; EMBEDDED</text>
+    <text x="20" y="166" fill="#EAE4D3" font-size="11" font-weight="700" letter-spacing="1" class="mono">02 // IOT &amp; EMBEDDED</text>
     <text x="20" y="190" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">Sensors, LoRa &amp; Edge Sec</text>
     <text x="20" y="212" fill="#8B949E" font-size="11.5" class="sans">ESP32 · Arduino · MQTT · C++</text>
     <text x="20" y="232" fill="#6E7681" font-size="10.5" class="mono">Top 15/450+ Samsung IoT</text>
@@ -122,7 +122,7 @@
   <!-- PILLAR 3: UAV, DRONES & ROBOTICS -->
   <g transform="translate(608, 0)">
     <rect x="1.5" y="1.5" width="285" height="252" rx="14" fill="url(#pBg)" stroke="#30363D" stroke-width="1.5"/>
-    <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#38BDF8" opacity="0.8"/>
+    <rect x="2" y="2" width="284" height="2.5" rx="1" fill="#B8A88A" opacity="0.8"/>
 
     <g transform="translate(18, 22)">
       <rect x="0" y="0" width="248" height="114" rx="10" fill="#0D1117" stroke="#21262D"/>
@@ -133,23 +133,23 @@
       <g transform="translate(124, 48)">
         <animateTransform attributeName="transform" type="translate" values="124,45; 124,52; 124,45" dur="2.8s" repeatCount="indefinite"/>
         <!-- LiDAR Sweep Cone -->
-        <polygon points="0,8 -42,46 42,46" fill="#38BDF8" opacity="0.14">
+        <polygon points="0,8 -42,46 42,46" fill="#B8A88A" opacity="0.14">
           <animate attributeName="opacity" values="0.08;0.24;0.08" dur="1.6s" repeatCount="indefinite"/>
         </polygon>
         <!-- Arms & Body -->
         <line x1="-38" y1="0" x2="38" y2="0" stroke="#8B949E" stroke-width="2.5"/>
-        <rect x="-14" y="-7" width="28" height="14" rx="4" fill="#0A192F" stroke="#00F5A0" stroke-width="1.6"/>
-        <circle cx="0" cy="0" r="3" fill="#00F5A0" filter="url(#pGlow)"/>
+        <rect x="-14" y="-7" width="28" height="14" rx="4" fill="#161B22" stroke="#DBC481" stroke-width="1.6"/>
+        <circle cx="0" cy="0" r="3" fill="#DBC481" filter="url(#pGlow)"/>
 
         <!-- Left Spinning Propeller -->
         <g transform="translate(-38, -5)">
-          <line x1="-16" y1="0" x2="16" y2="0" stroke="#00D9F5" stroke-width="2.2" stroke-linecap="round">
+          <line x1="-16" y1="0" x2="16" y2="0" stroke="#EAE4D3" stroke-width="2.2" stroke-linecap="round">
             <animateTransform attributeName="transform" type="scale" values="1 1; 0.2 1; 1 1" dur="0.18s" repeatCount="indefinite"/>
           </line>
         </g>
         <!-- Right Spinning Propeller -->
         <g transform="translate(38, -5)">
-          <line x1="-16" y1="0" x2="16" y2="0" stroke="#00D9F5" stroke-width="2.2" stroke-linecap="round">
+          <line x1="-16" y1="0" x2="16" y2="0" stroke="#EAE4D3" stroke-width="2.2" stroke-linecap="round">
             <animateTransform attributeName="transform" type="scale" values="0.2 1; 1 1; 0.2 1" dur="0.18s" repeatCount="indefinite"/>
           </line>
         </g>
@@ -157,7 +157,7 @@
       <text x="18" y="20" fill="#6E7681" font-size="9" class="mono">ALT: 12.4m · SLAM LOCK</text>
     </g>
 
-    <text x="20" y="166" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="1" class="mono">03 // UAV &amp; ROBOTICS</text>
+    <text x="20" y="166" fill="#B8A88A" font-size="11" font-weight="700" letter-spacing="1" class="mono">03 // UAV &amp; ROBOTICS</text>
     <text x="20" y="190" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">Flight Control &amp; SLAM</text>
     <text x="20" y="212" fill="#8B949E" font-size="11.5" class="sans">ArduPilot · MAVLink · LiDAR</text>
     <text x="20" y="232" fill="#6E7681" font-size="10.5" class="mono">1st SVIT Drone · Boeing Top 14</text>
@@ -166,22 +166,22 @@
   <!-- PILLAR 4: FULL-STACK & MOBILE ENGINEERING -->
   <g transform="translate(912, 0)">
     <rect x="1.5" y="1.5" width="286" height="252" rx="14" fill="url(#pBg)" stroke="#30363D" stroke-width="1.5"/>
-    <rect x="2" y="2" width="285" height="2.5" rx="1" fill="#A78BFA" opacity="0.85"/>
+    <rect x="2" y="2" width="285" height="2.5" rx="1" fill="#C4A862" opacity="0.85"/>
 
     <g transform="translate(18, 22)">
       <rect x="0" y="0" width="250" height="114" rx="10" fill="#0D1117" stroke="#21262D"/>
       <!-- 3-Tier Architecture Pipeline -->
-      <rect x="16" y="34" width="54" height="44" rx="6" fill="#0A192F" stroke="#A78BFA" stroke-width="1.5"/>
+      <rect x="16" y="34" width="54" height="44" rx="6" fill="#161B22" stroke="#C4A862" stroke-width="1.5"/>
       <text x="43" y="54" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">UI</text>
-      <text x="43" y="68" text-anchor="middle" fill="#A78BFA" font-size="8.5" class="mono">React</text>
+      <text x="43" y="68" text-anchor="middle" fill="#C4A862" font-size="8.5" class="mono">React</text>
 
-      <rect x="98" y="34" width="54" height="44" rx="6" fill="#0A192F" stroke="#00D9F5" stroke-width="1.5"/>
+      <rect x="98" y="34" width="54" height="44" rx="6" fill="#161B22" stroke="#EAE4D3" stroke-width="1.5"/>
       <text x="125" y="54" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">API</text>
-      <text x="125" y="68" text-anchor="middle" fill="#00D9F5" font-size="8.5" class="mono">FastAPI</text>
+      <text x="125" y="68" text-anchor="middle" fill="#EAE4D3" font-size="8.5" class="mono">FastAPI</text>
 
-      <rect x="180" y="34" width="54" height="44" rx="6" fill="#0A192F" stroke="#00F5A0" stroke-width="1.5"/>
+      <rect x="180" y="34" width="54" height="44" rx="6" fill="#161B22" stroke="#DBC481" stroke-width="1.5"/>
       <text x="207" y="54" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">DATA</text>
-      <text x="207" y="68" text-anchor="middle" fill="#00F5A0" font-size="8.5" class="mono">Postgres</text>
+      <text x="207" y="68" text-anchor="middle" fill="#DBC481" font-size="8.5" class="mono">Postgres</text>
 
       <!-- Connections + Packets -->
       <line x1="70" y1="50" x2="98" y2="50" stroke="#30363D" stroke-width="1.5"/>
@@ -189,16 +189,16 @@
       <line x1="152" y1="50" x2="180" y2="50" stroke="#30363D" stroke-width="1.5"/>
       <line x1="152" y1="62" x2="180" y2="62" stroke="#30363D" stroke-width="1.5"/>
 
-      <circle r="3" fill="#00F5A0" filter="url(#pGlow)">
+      <circle r="3" fill="#DBC481" filter="url(#pGlow)">
         <animateMotion dur="2.2s" repeatCount="indefinite" path="M 70 50 L 98 50 L 152 50 L 180 50"/>
       </circle>
-      <circle r="3" fill="#A78BFA" filter="url(#pGlow)">
+      <circle r="3" fill="#C4A862" filter="url(#pGlow)">
         <animateMotion dur="2.2s" repeatCount="indefinite" path="M 180 62 L 152 62 L 98 62 L 70 62"/>
       </circle>
       <text x="125" y="20" text-anchor="middle" fill="#6E7681" font-size="9" class="mono">200 OK · ASYNC PIPELINE</text>
     </g>
 
-    <text x="20" y="166" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="1" class="mono">04 // FULL-STACK</text>
+    <text x="20" y="166" fill="#C4A862" font-size="11" font-weight="700" letter-spacing="1" class="mono">04 // FULL-STACK</text>
     <text x="20" y="190" fill="#F0F6FC" font-size="16" font-weight="700" class="sans">Web, Mobile &amp; Desktop</text>
     <text x="20" y="212" fill="#8B949E" font-size="11.5" class="sans">TypeScript · React · Flask · Docker</text>
     <text x="20" y="232" fill="#6E7681" font-size="10.5" class="mono">Cloudflare · Vercel · Electron</text>

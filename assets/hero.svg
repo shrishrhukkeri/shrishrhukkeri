@@ -2,38 +2,38 @@
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="60%" stop-color="#111722"/>
-      <stop offset="100%" stop-color="#0D141F"/>
+      <stop offset="60%" stop-color="#131820"/>
+      <stop offset="100%" stop-color="#11161D"/>
     </linearGradient>
     <linearGradient id="neonLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3FB950" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#00F5A0"/>
-      <stop offset="65%" stop-color="#58A6FF"/>
-      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C4A862" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#DBC481"/>
+      <stop offset="65%" stop-color="#D8CEB8"/>
+      <stop offset="100%" stop-color="#D8CEB8" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="64" y1="115" x2="720" y2="115" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F0F6FC"/>
       <stop offset="70%" stop-color="#E6EDF3"/>
-      <stop offset="100%" stop-color="#79C0FF"/>
+      <stop offset="100%" stop-color="#E6DFCC"/>
     </linearGradient>
     <linearGradient id="accentBar" x1="64" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F5A0"/>
-      <stop offset="100%" stop-color="#58A6FF"/>
+      <stop offset="0%" stop-color="#DBC481"/>
+      <stop offset="100%" stop-color="#D8CEB8"/>
     </linearGradient>
     <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#DBC481" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D8CEB8" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="ambientGlow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(975 158) rotate(90) scale(185 215)">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#00F5A0" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#D8CEB8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#DBC481" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
     <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262D" stroke-width="1" opacity="0.55"/>
     </pattern>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feGaussianBlur stdDeviation="1.3" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="cardClip">
@@ -62,20 +62,20 @@
     <rect x="1" y="1" width="1198" height="2" fill="url(#neonLine)" opacity="0.85"/>
 
     <!-- Subtle Corner Brackets -->
-    <path d="M 22 40 L 22 22 L 40 22" stroke="#3FB950" stroke-width="1.4" opacity="0.55"/>
-    <path d="M 1160 22 L 1178 22 L 1178 40" stroke="#58A6FF" stroke-width="1.4" opacity="0.55"/>
+    <path d="M 22 40 L 22 22 L 40 22" stroke="#C4A862" stroke-width="1.4" opacity="0.55"/>
+    <path d="M 1160 22 L 1178 22 L 1178 40" stroke="#D8CEB8" stroke-width="1.4" opacity="0.55"/>
 
     <!-- Top Status Pills -->
     <g transform="translate(64, 48)">
       <rect x="0" y="-14" width="268" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <circle cx="15" cy="-2" r="3.8" fill="#3FB950" filter="url(#glow)" class="pulse"/>
+      <circle cx="15" cy="-2" r="3.8" fill="#C4A862" filter="url(#glow)" class="pulse"/>
       <text x="27" y="2" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9" class="mono">ONLINE // BENGALURU, IN</text>
 
       <rect x="280" y="-14" width="184" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="372" y="2" text-anchor="middle" fill="#79C0FF" font-size="11" font-weight="600" letter-spacing="0.7" class="mono">RNSIT CSE '27 · 9.07</text>
+      <text x="372" y="2" text-anchor="middle" fill="#E6DFCC" font-size="11" font-weight="600" letter-spacing="0.7" class="mono">RNSIT CSE '27 · 9.07</text>
 
       <rect x="476" y="-14" width="184" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="568" y="2" text-anchor="middle" fill="#3FB950" font-size="11" font-weight="600" letter-spacing="0.7" class="mono">2× IEEE · SIH WINNER</text>
+      <text x="568" y="2" text-anchor="middle" fill="#C4A862" font-size="11" font-weight="600" letter-spacing="0.7" class="mono">2× IEEE · SIH WINNER</text>
     </g>
 
     <!-- Primary Title & Tagline -->
@@ -92,14 +92,14 @@
 
     <!-- Domain Pill Strip -->
     <g transform="translate(64, 240)">
-      <rect x="0" y="0" width="142" height="26" rx="6" fill="#161B22" stroke="#3FB950" stroke-opacity="0.4"/>
-      <text x="71" y="17" text-anchor="middle" fill="#3FB950" font-size="11" font-weight="600" class="mono">AI / CV &amp; LLMs</text>
+      <rect x="0" y="0" width="142" height="26" rx="6" fill="#161B22" stroke="#C4A862" stroke-opacity="0.4"/>
+      <text x="71" y="17" text-anchor="middle" fill="#C4A862" font-size="11" font-weight="600" class="mono">AI / CV &amp; LLMs</text>
 
-      <rect x="154" y="0" width="152" height="26" rx="6" fill="#161B22" stroke="#58A6FF" stroke-opacity="0.4"/>
-      <text x="230" y="17" text-anchor="middle" fill="#79C0FF" font-size="11" font-weight="600" class="mono">ESP32 · LoRa · IoT</text>
+      <rect x="154" y="0" width="152" height="26" rx="6" fill="#161B22" stroke="#D8CEB8" stroke-opacity="0.4"/>
+      <text x="230" y="17" text-anchor="middle" fill="#E6DFCC" font-size="11" font-weight="600" class="mono">ESP32 · LoRa · IoT</text>
 
-      <rect x="318" y="0" width="148" height="26" rx="6" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.4"/>
-      <text x="392" y="17" text-anchor="middle" fill="#58A6FF" font-size="11" font-weight="600" class="mono">UAV · SLAM · ROS</text>
+      <rect x="318" y="0" width="148" height="26" rx="6" fill="#161B22" stroke="#B8A88A" stroke-opacity="0.4"/>
+      <text x="392" y="17" text-anchor="middle" fill="#D8CEB8" font-size="11" font-weight="600" class="mono">UAV · SLAM · ROS</text>
 
       <rect x="478" y="0" width="174" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
       <text x="565" y="17" text-anchor="middle" fill="#C9D1D9" font-size="11" font-weight="600" class="mono">TypeScript · Python</text>
@@ -111,68 +111,68 @@
       <circle cx="0" cy="0" r="88" stroke="#30363D" stroke-width="1.2"/>
       <circle cx="0" cy="0" r="50" stroke="#21262D" stroke-width="1.2" stroke-dasharray="3 4"/>
 
-      <line x1="0" y1="0" x2="0" y2="-88" stroke="#3FB950" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
-      <line x1="0" y1="0" x2="88" y2="0" stroke="#58A6FF" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
-      <line x1="0" y1="0" x2="0" y2="88" stroke="#79C0FF" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
-      <line x1="0" y1="0" x2="-88" y2="0" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
+      <line x1="0" y1="0" x2="0" y2="-88" stroke="#C4A862" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
+      <line x1="0" y1="0" x2="88" y2="0" stroke="#D8CEB8" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
+      <line x1="0" y1="0" x2="0" y2="88" stroke="#E6DFCC" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
+      <line x1="0" y1="0" x2="-88" y2="0" stroke="#C4A862" stroke-width="1.2" stroke-opacity="0.5" class="dashFlow"/>
 
       <g>
         <path d="M 0 0 L 0 -86 A 86 86 0 0 1 74 -43 Z" fill="url(#sweepGrad)"/>
-        <line x1="0" y1="0" x2="0" y2="-86" stroke="#00F5A0" stroke-width="1.2" opacity="0.6"/>
+        <line x1="0" y1="0" x2="0" y2="-86" stroke="#DBC481" stroke-width="1.2" opacity="0.6"/>
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="9s" repeatCount="indefinite"/>
       </g>
 
       <g>
-        <path d="M -110 0 A 110 110 0 0 1 -35 -104" stroke="#58A6FF" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
-        <path d="M 110 0 A 110 110 0 0 1 35 104" stroke="#00F5A0" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+        <path d="M -110 0 A 110 110 0 0 1 -35 -104" stroke="#D8CEB8" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+        <path d="M 110 0 A 110 110 0 0 1 35 104" stroke="#DBC481" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
         <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="15s" repeatCount="indefinite"/>
       </g>
 
-      <circle cx="0" cy="0" r="22" fill="#161B22" stroke="#00F5A0" stroke-width="1.6" filter="url(#glow)"/>
-      <text x="0" y="4" text-anchor="middle" fill="#00F5A0" font-size="10" font-weight="800" class="mono">CORE</text>
+      <circle cx="0" cy="0" r="22" fill="#161B22" stroke="#DBC481" stroke-width="1.6" filter="url(#glow)"/>
+      <text x="0" y="4" text-anchor="middle" fill="#DBC481" font-size="10" font-weight="800" class="mono">CORE</text>
 
       <g transform="translate(0, -88)">
-        <rect x="-28" y="-14" width="56" height="28" rx="8" fill="#161B22" stroke="#3FB950" stroke-width="1.3"/>
-        <circle cx="-13" cy="0" r="2.8" fill="#3FB950" class="pulse"/>
+        <rect x="-28" y="-14" width="56" height="28" rx="8" fill="#161B22" stroke="#C4A862" stroke-width="1.3"/>
+        <circle cx="-13" cy="0" r="2.8" fill="#C4A862" class="pulse"/>
         <text x="6" y="4" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">AI/ML</text>
       </g>
 
       <g transform="translate(88, 0)">
-        <rect x="-26" y="-14" width="52" height="28" rx="8" fill="#161B22" stroke="#58A6FF" stroke-width="1.3"/>
-        <circle cx="-11" cy="0" r="2.8" fill="#58A6FF" class="pulseSlow"/>
+        <rect x="-26" y="-14" width="52" height="28" rx="8" fill="#161B22" stroke="#D8CEB8" stroke-width="1.3"/>
+        <circle cx="-11" cy="0" r="2.8" fill="#D8CEB8" class="pulseSlow"/>
         <text x="6" y="4" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">IoT</text>
       </g>
 
       <g transform="translate(0, 88)">
-        <rect x="-26" y="-14" width="52" height="28" rx="8" fill="#161B22" stroke="#79C0FF" stroke-width="1.3"/>
-        <circle cx="-11" cy="0" r="2.8" fill="#79C0FF" class="pulse"/>
+        <rect x="-26" y="-14" width="52" height="28" rx="8" fill="#161B22" stroke="#E6DFCC" stroke-width="1.3"/>
+        <circle cx="-11" cy="0" r="2.8" fill="#E6DFCC" class="pulse"/>
         <text x="6" y="4" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">UAV</text>
       </g>
 
       <g transform="translate(-88, 0)">
-        <rect x="-32" y="-14" width="64" height="28" rx="8" fill="#161B22" stroke="#A78BFA" stroke-width="1.3"/>
-        <circle cx="-17" cy="0" r="2.8" fill="#A78BFA" class="pulseSlow"/>
+        <rect x="-32" y="-14" width="64" height="28" rx="8" fill="#161B22" stroke="#C4A862" stroke-width="1.3"/>
+        <circle cx="-17" cy="0" r="2.8" fill="#C4A862" class="pulseSlow"/>
         <text x="6" y="4" text-anchor="middle" fill="#E6EDF3" font-size="9.5" font-weight="700" class="mono">STACK</text>
       </g>
 
-      <circle r="2.8" fill="#00F5A0" filter="url(#glow)">
+      <circle r="2.8" fill="#DBC481" filter="url(#glow)">
         <animateMotion dur="2.2s" repeatCount="indefinite" path="M 0 -74 L 0 -22"/>
       </circle>
-      <circle r="2.8" fill="#58A6FF" filter="url(#glow)">
+      <circle r="2.8" fill="#D8CEB8" filter="url(#glow)">
         <animateMotion dur="2.6s" repeatCount="indefinite" path="M 22 0 L 62 0"/>
       </circle>
-      <circle r="2.8" fill="#79C0FF" filter="url(#glow)">
+      <circle r="2.8" fill="#E6DFCC" filter="url(#glow)">
         <animateMotion dur="2.4s" repeatCount="indefinite" path="M 0 74 L 0 22"/>
       </circle>
-      <circle r="2.8" fill="#A78BFA" filter="url(#glow)">
+      <circle r="2.8" fill="#C4A862" filter="url(#glow)">
         <animateMotion dur="2.8s" repeatCount="indefinite" path="M -22 0 L -56 0"/>
       </circle>
     </g>
 
     <!-- Bottom Animated Signal Waveform -->
     <path d="M 1 312 Q 140 296, 260 312 T 520 312 T 780 308 T 1040 314 T 1199 308" stroke="#21262D" stroke-width="1.3" fill="none"/>
-    <path d="M 1 312 Q 140 296, 260 312 T 520 312 T 780 308 T 1040 314 T 1199 308" stroke="#00F5A0" stroke-width="1.8" fill="none" filter="url(#glow)" class="traceFlow"/>
-    <path d="M 1 320 Q 180 330, 340 316 T 680 318 T 980 312 T 1199 320" stroke="#58A6FF" stroke-width="1.4" fill="none" opacity="0.75" class="traceFlow2"/>
+    <path d="M 1 312 Q 140 296, 260 312 T 520 312 T 780 308 T 1040 314 T 1199 308" stroke="#DBC481" stroke-width="1.8" fill="none" filter="url(#glow)" class="traceFlow"/>
+    <path d="M 1 320 Q 180 330, 340 316 T 680 318 T 980 312 T 1199 320" stroke="#D8CEB8" stroke-width="1.4" fill="none" opacity="0.75" class="traceFlow2"/>
   </g>
 
   <rect x="1" y="1" width="1198" height="338" rx="14" stroke="#30363D" stroke-width="1"/>
